@@ -1,4 +1,3197 @@
 {
-  "version": 1,
-  "items": []
+  "items": [
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/flare-anamorfico-blu.jpg",
+        "sha256": "98a56719ebd26ddbcd505c647ce478ae795ec4c4d07ac67e33d4e1912bd8017b",
+        "size": 227368
+      },
+      "height": 1800,
+      "id": "flare-anamorfico-blu",
+      "keywords": [
+        "anamorfico",
+        "lente",
+        "cinema",
+        "striscia"
+      ],
+      "name": "Riflesso anamorfico blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso anamorfico blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-anamorfico-blu.webp",
+      "width": 3200
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "purple"
+      ],
+      "file": {
+        "path": "originals/flare-anamorfico-viola.jpg",
+        "sha256": "2706bcd0f02c729f0be263d57899a223d1853137d3aa479a2b9b3f5360eadfed",
+        "size": 221401
+      },
+      "height": 1800,
+      "id": "flare-anamorfico-viola",
+      "keywords": [
+        "anamorfico",
+        "lente",
+        "cinema",
+        "striscia"
+      ],
+      "name": "Riflesso anamorfico viola",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso anamorfico viola",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-anamorfico-viola.webp",
+      "width": 3200
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/flare-sole-caldo.jpg",
+        "sha256": "37a47ee9325c5b4bbdfd949051169a9f67d138993a62dfa299254a70dfe264a0",
+        "size": 302180
+      },
+      "height": 2400,
+      "id": "flare-sole-caldo",
+      "keywords": [
+        "sole",
+        "lente",
+        "tramonto",
+        "raggi"
+      ],
+      "name": "Riflesso di sole caldo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso di sole caldo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-sole-caldo.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/flare-stella-bianca.jpg",
+        "sha256": "9770c810884910fa8eca63106932718f651ffbdf81b5ec64064945271f275c0e",
+        "size": 241958
+      },
+      "height": 2400,
+      "id": "flare-stella-bianca",
+      "keywords": [
+        "stella",
+        "lente",
+        "raggi",
+        "luce"
+      ],
+      "name": "Stella di luce bianca",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Stella di luce bianca",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-stella-bianca.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "cyan",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/flare-cinematico-ciano.jpg",
+        "sha256": "15755474307495cb4357d7c3012b577223e03f98f9d490f659f569537fec892d",
+        "size": 262670
+      },
+      "height": 1800,
+      "id": "flare-cinematico-ciano",
+      "keywords": [
+        "anamorfico",
+        "cinema",
+        "lente",
+        "fantascienza"
+      ],
+      "name": "Riflesso cinematografico ciano",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso cinematografico ciano",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-cinematico-ciano.webp",
+      "width": 3200
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "multi",
+        "white"
+      ],
+      "file": {
+        "path": "originals/flare-arcobaleno.jpg",
+        "sha256": "aadbc49f6e5923c4cb369583055bc93ea48d40bb56c9781b1d146ed6ac17e8cc",
+        "size": 319558
+      },
+      "height": 2400,
+      "id": "flare-arcobaleno",
+      "keywords": [
+        "arcobaleno",
+        "anello",
+        "lente",
+        "sole"
+      ],
+      "name": "Riflesso con anello arcobaleno",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso con anello arcobaleno",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-arcobaleno.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/flare-rosso-intenso.jpg",
+        "sha256": "6f28b0ca600c11938d2cb16594165ead068d0248068cf2e1667ac4d2d44a1d4d",
+        "size": 265516
+      },
+      "height": 1800,
+      "id": "flare-rosso-intenso",
+      "keywords": [
+        "rosso",
+        "lente",
+        "drammatico",
+        "striscia"
+      ],
+      "name": "Riflesso rosso intenso",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso rosso intenso",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-rosso-intenso.webp",
+      "width": 3200
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/flare-dorato-angolo.jpg",
+        "sha256": "12660d55670cdb0605d186e49db42f0fe2981bcfef6ab21c1db396aedc2dcfda",
+        "size": 270168
+      },
+      "height": 2400,
+      "id": "flare-dorato-angolo",
+      "keywords": [
+        "oro",
+        "angolo",
+        "sole",
+        "lente"
+      ],
+      "name": "Riflesso dorato dall'angolo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso dorato dall'angolo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-dorato-angolo.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "green"
+      ],
+      "file": {
+        "path": "originals/flare-verde-smeraldo.jpg",
+        "sha256": "869e40f58514d4ebece927690ac62f6bb5c95bc4e220c0be1f54831561c6a0e4",
+        "size": 274969
+      },
+      "height": 2400,
+      "id": "flare-verde-smeraldo",
+      "keywords": [
+        "verde",
+        "smeraldo",
+        "lente",
+        "magia"
+      ],
+      "name": "Riflesso verde smeraldo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso verde smeraldo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-verde-smeraldo.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "lens-flares",
+      "colors": [
+        "pink"
+      ],
+      "file": {
+        "path": "originals/flare-rosa-sogno.jpg",
+        "sha256": "e9a6f27effe07822f16ce9b9add8cb32676e88894e37b2379cf3c4229f33760b",
+        "size": 319828
+      },
+      "height": 2400,
+      "id": "flare-rosa-sogno",
+      "keywords": [
+        "rosa",
+        "sogno",
+        "romantico",
+        "lente"
+      ],
+      "name": "Riflesso rosa sognante",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso rosa sognante",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-rosa-sogno.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "orange",
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/leak-tramonto.jpg",
+        "sha256": "7651e39ba3c097e7667b2a9fb48fd1220030631660cb4cc52a225cefe2450930",
+        "size": 346855
+      },
+      "height": 3000,
+      "id": "leak-tramonto",
+      "keywords": [
+        "pellicola",
+        "analogico",
+        "tramonto",
+        "vintage"
+      ],
+      "name": "Luce di tramonto dal bordo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce di tramonto dal bordo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-tramonto.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/leak-rosso-pellicola.jpg",
+        "sha256": "93c67aa8cf92dc917d49adc8bd61a847e5036f033bf0abfa013276836ef42301",
+        "size": 337554
+      },
+      "height": 3000,
+      "id": "leak-rosso-pellicola",
+      "keywords": [
+        "pellicola",
+        "bruciatura",
+        "analogico",
+        "vintage"
+      ],
+      "name": "Bruciatura rossa di pellicola",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bruciatura rossa di pellicola",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-rosso-pellicola.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/leak-oro.jpg",
+        "sha256": "1782bf8a10f9a1cb0e1b4154454e0294861bc699a2d3a05cb037cfed63424ccf",
+        "size": 353529
+      },
+      "height": 3000,
+      "id": "leak-oro",
+      "keywords": [
+        "oro",
+        "caldo",
+        "estate",
+        "pellicola"
+      ],
+      "name": "Luce dorata calda",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce dorata calda",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-oro.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "multi"
+      ],
+      "file": {
+        "path": "originals/leak-prisma.jpg",
+        "sha256": "84148ad1901f944e1afb422c5db3c82ed7f21f8595ca9f5aeec94fd1e3be1065",
+        "size": 406696
+      },
+      "height": 3000,
+      "id": "leak-prisma",
+      "keywords": [
+        "prisma",
+        "arcobaleno",
+        "rifrazione",
+        "vetro"
+      ],
+      "name": "Prisma arcobaleno",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Prisma arcobaleno",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-prisma.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "pink",
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/leak-magenta-blu.jpg",
+        "sha256": "f8b73753635ec28282a56f1d412f8ab37effbfc36f79574022d7630e04ee5557",
+        "size": 350645
+      },
+      "height": 3000,
+      "id": "leak-magenta-blu",
+      "keywords": [
+        "neon",
+        "notte",
+        "sogno",
+        "pellicola"
+      ],
+      "name": "Luce magenta e blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce magenta e blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-magenta-blu.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "cyan",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/leak-ciano-freddo.jpg",
+        "sha256": "341b5dbc41e422529f56bab1618d90cf1d9c1a10e8cc51382fac1b93d2036b1c",
+        "size": 343367
+      },
+      "height": 3000,
+      "id": "leak-ciano-freddo",
+      "keywords": [
+        "freddo",
+        "inverno",
+        "pellicola",
+        "ghiaccio"
+      ],
+      "name": "Luce ciano fredda",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce ciano fredda",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-ciano-freddo.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "purple"
+      ],
+      "file": {
+        "path": "originals/leak-viola-notte.jpg",
+        "sha256": "32bee93ff2d0e038b7b9a01186aab3616438209d9e2ad9204f58d68c1de6acbe",
+        "size": 336587
+      },
+      "height": 3000,
+      "id": "leak-viola-notte",
+      "keywords": [
+        "notte",
+        "viola",
+        "sogno",
+        "analogico"
+      ],
+      "name": "Luce viola notturna",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce viola notturna",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-viola-notte.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "orange",
+        "pink",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/leak-pesca.jpg",
+        "sha256": "dfed4b12f3d12aca17a23257fe966718cfaabd8cd08b85f871e05c23e033fd06",
+        "size": 348049
+      },
+      "height": 3000,
+      "id": "leak-pesca",
+      "keywords": [
+        "pesca",
+        "morbido",
+        "estate",
+        "pellicola"
+      ],
+      "name": "Luce color pesca",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce color pesca",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-pesca.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "green",
+        "yellow"
+      ],
+      "file": {
+        "path": "originals/leak-verde-acido.jpg",
+        "sha256": "93784c0c979a55b904227b302c575e9900176c9613d84a339e8afe892acb4347",
+        "size": 353429
+      },
+      "height": 3000,
+      "id": "leak-verde-acido",
+      "keywords": [
+        "acido",
+        "verde",
+        "sperimentale",
+        "pellicola"
+      ],
+      "name": "Luce verde acido",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce verde acido",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-verde-acido.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-leaks",
+      "colors": [
+        "multi",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/leak-prisma-caldo.jpg",
+        "sha256": "c34284e01277af3edde0a3aa4ba5de04af7ecda90649c10611c58a7629e6b9ba",
+        "size": 471507
+      },
+      "height": 3000,
+      "id": "leak-prisma-caldo",
+      "keywords": [
+        "prisma",
+        "arcobaleno",
+        "caldo",
+        "rifrazione"
+      ],
+      "name": "Prisma caldo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Prisma caldo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/leak-prisma-caldo.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/glow-sfera-bianca.jpg",
+        "sha256": "f4f878fe476ae83c39b2d03d4302281246aca53b76e0652bc0c599563d6b0148",
+        "size": 221093
+      },
+      "height": 2400,
+      "id": "glow-sfera-bianca",
+      "keywords": [
+        "sfera",
+        "luce",
+        "bagliore",
+        "orb"
+      ],
+      "name": "Sfera luminosa bianca",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sfera luminosa bianca",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-sfera-bianca.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/glow-sfera-blu.jpg",
+        "sha256": "3101923a1980bba80f48e0b18f19ec24c674f64ec9e287b40fc347b581b01aae",
+        "size": 217288
+      },
+      "height": 2400,
+      "id": "glow-sfera-blu",
+      "keywords": [
+        "sfera",
+        "luce",
+        "bagliore",
+        "orb",
+        "magia"
+      ],
+      "name": "Sfera luminosa blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sfera luminosa blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-sfera-blu.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-sfera-oro.jpg",
+        "sha256": "1b903dfec1d1d7c0103d6ba1df484c4ca2c3da046ed0eb430c2f399bb5252fff",
+        "size": 227251
+      },
+      "height": 2400,
+      "id": "glow-sfera-oro",
+      "keywords": [
+        "sfera",
+        "oro",
+        "bagliore",
+        "sole"
+      ],
+      "name": "Sfera luminosa dorata",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sfera luminosa dorata",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-sfera-oro.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "pink"
+      ],
+      "file": {
+        "path": "originals/glow-sfera-rosa.jpg",
+        "sha256": "ae584af67910a1b3266b72d8fec7d4f8ad036a6077a3159895d84cc8489c8a6c",
+        "size": 221073
+      },
+      "height": 2400,
+      "id": "glow-sfera-rosa",
+      "keywords": [
+        "sfera",
+        "rosa",
+        "bagliore",
+        "sogno"
+      ],
+      "name": "Sfera luminosa rosa",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sfera luminosa rosa",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-sfera-rosa.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "green"
+      ],
+      "file": {
+        "path": "originals/glow-sfera-verde.jpg",
+        "sha256": "4f48cbad978b825c39dd2de3c9affa52128051e713c72b9a11dac3c283c6a8f8",
+        "size": 220628
+      },
+      "height": 2400,
+      "id": "glow-sfera-verde",
+      "keywords": [
+        "sfera",
+        "verde",
+        "bagliore",
+        "radioattivo"
+      ],
+      "name": "Sfera luminosa verde",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sfera luminosa verde",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-sfera-verde.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "pink",
+        "purple"
+      ],
+      "file": {
+        "path": "originals/glow-anello-neon.jpg",
+        "sha256": "6a3d9c0a504e96521c292cdbdb90421adb82884f505de274006c8ba3b0de27fd",
+        "size": 296236
+      },
+      "height": 2400,
+      "id": "glow-anello-neon",
+      "keywords": [
+        "anello",
+        "neon",
+        "cerchio",
+        "cornice"
+      ],
+      "name": "Anello al neon",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Anello al neon",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-anello-neon.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "cyan",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/glow-anello-ciano.jpg",
+        "sha256": "29c145874a5b91b0d34e73d4be8412bc21777bb821b18197bef052f209cd0cee",
+        "size": 307883
+      },
+      "height": 2400,
+      "id": "glow-anello-ciano",
+      "keywords": [
+        "anello",
+        "neon",
+        "cerchio",
+        "portale"
+      ],
+      "name": "Anello ciano",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Anello ciano",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-anello-ciano.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-aura-fuoco.jpg",
+        "sha256": "272698cbc85b55c9cdac47f0a13fad304c265508f6ea39df2657ceca0d903e38",
+        "size": 321470
+      },
+      "height": 2400,
+      "id": "glow-aura-fuoco",
+      "keywords": [
+        "aura",
+        "anello",
+        "fuoco",
+        "energia"
+      ],
+      "name": "Aura di fuoco",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Aura di fuoco",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-aura-fuoco.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "blue",
+        "pink"
+      ],
+      "file": {
+        "path": "originals/glow-doppio-blu-rosa.jpg",
+        "sha256": "79301d72c5b6ab940d82680653ab910a53a2bd2d7c1d37244f405cf13590f85e",
+        "size": 224120
+      },
+      "height": 2400,
+      "id": "glow-doppio-blu-rosa",
+      "keywords": [
+        "doppio",
+        "bagliore",
+        "neon",
+        "coppia"
+      ],
+      "name": "Doppio bagliore blu e rosa",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Doppio bagliore blu e rosa",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-doppio-blu-rosa.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "glow",
+      "colors": [
+        "orange",
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-doppio-caldo.jpg",
+        "sha256": "87da6d991adc66a4f174e094150ba6e90b09f2258768fd875b75daa0c8149731",
+        "size": 226724
+      },
+      "height": 2400,
+      "id": "glow-doppio-caldo",
+      "keywords": [
+        "doppio",
+        "bagliore",
+        "caldo",
+        "luci"
+      ],
+      "name": "Doppio bagliore caldo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Doppio bagliore caldo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-doppio-caldo.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/bokeh-oro.jpg",
+        "sha256": "f109a0eff8ffd3a2dffae7561ff94e0e7d5504c4011fce5100a0a90a4da0065a",
+        "size": 494478
+      },
+      "height": 3000,
+      "id": "bokeh-oro",
+      "keywords": [
+        "sfocato",
+        "luci",
+        "festa",
+        "natale"
+      ],
+      "name": "Bokeh dorato",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh dorato",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-oro.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/bokeh-blu-citta.jpg",
+        "sha256": "a924e20ba35a9bd375761c3356743ab98daed2aa81e8084190aac2d84948624b",
+        "size": 505288
+      },
+      "height": 3000,
+      "id": "bokeh-blu-citta",
+      "keywords": [
+        "sfocato",
+        "città",
+        "notte",
+        "luci"
+      ],
+      "name": "Luci di città blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luci di città blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-blu-citta.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "multi"
+      ],
+      "file": {
+        "path": "originals/bokeh-multicolore.jpg",
+        "sha256": "0bf681f7d345c877857151284d2122ec25d94babe37bf74f6002049401fcd644",
+        "size": 505333
+      },
+      "height": 3000,
+      "id": "bokeh-multicolore",
+      "keywords": [
+        "sfocato",
+        "luci",
+        "festa",
+        "colori"
+      ],
+      "name": "Bokeh multicolore",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh multicolore",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-multicolore.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "pink"
+      ],
+      "file": {
+        "path": "originals/bokeh-rosa.jpg",
+        "sha256": "ea4db4457af1b66ee2e0e25e2da501688bd930e41e1ecdb3669ca03677f8c0f7",
+        "size": 468467
+      },
+      "height": 3000,
+      "id": "bokeh-rosa",
+      "keywords": [
+        "sfocato",
+        "romantico",
+        "luci",
+        "sogno"
+      ],
+      "name": "Bokeh rosa",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh rosa",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-rosa.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/bokeh-esagoni-caldi.jpg",
+        "sha256": "51737e6c978208ca008a2fb5e056b5e9bce8806b9b4fc5f495ddf95a3f7ed708",
+        "size": 491615
+      },
+      "height": 3000,
+      "id": "bokeh-esagoni-caldi",
+      "keywords": [
+        "esagoni",
+        "obiettivo",
+        "sfocato",
+        "luci"
+      ],
+      "name": "Bokeh esagonale caldo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh esagonale caldo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-esagoni-caldi.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "cyan",
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/bokeh-esagoni-freddi.jpg",
+        "sha256": "ac88a051715d112f9a5d8d6dd8fdc6b593dc01a5708e275d885e6f97cc521470",
+        "size": 476521
+      },
+      "height": 3000,
+      "id": "bokeh-esagoni-freddi",
+      "keywords": [
+        "esagoni",
+        "obiettivo",
+        "sfocato",
+        "notte"
+      ],
+      "name": "Bokeh esagonale freddo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh esagonale freddo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-esagoni-freddi.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "pink",
+        "red"
+      ],
+      "file": {
+        "path": "originals/bokeh-cuori-rosa.jpg",
+        "sha256": "d5c17104643068b953ca3f323c3daa220924ea601aff89d397bebc900b050420",
+        "size": 391520
+      },
+      "height": 3000,
+      "id": "bokeh-cuori-rosa",
+      "keywords": [
+        "cuori",
+        "amore",
+        "san valentino",
+        "sfocato"
+      ],
+      "name": "Bokeh a cuori rosa",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh a cuori rosa",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-cuori-rosa.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/bokeh-cuori-oro.jpg",
+        "sha256": "e95c36c0535260e06adafa4d01b7d6cae31986870ff59fe3f02b09ebea7328c2",
+        "size": 417889
+      },
+      "height": 3000,
+      "id": "bokeh-cuori-oro",
+      "keywords": [
+        "cuori",
+        "amore",
+        "oro",
+        "sfocato"
+      ],
+      "name": "Bokeh a cuori dorati",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh a cuori dorati",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-cuori-oro.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "green"
+      ],
+      "file": {
+        "path": "originals/bokeh-verde.jpg",
+        "sha256": "90c2b832a35f39a09f94881189e63423b17b70dc9d60673f63edae9b04f08d09",
+        "size": 502803
+      },
+      "height": 3000,
+      "id": "bokeh-verde",
+      "keywords": [
+        "sfocato",
+        "natura",
+        "foresta",
+        "luci"
+      ],
+      "name": "Bokeh verde",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh verde",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-verde.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "bokeh",
+      "colors": [
+        "white",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/bokeh-neve.jpg",
+        "sha256": "720f5dbad8472bc311bcbeb04f74bec2e705ffdd06703a7970e48a02892d955d",
+        "size": 415227
+      },
+      "height": 3000,
+      "id": "bokeh-neve",
+      "keywords": [
+        "neve",
+        "inverno",
+        "sfocato",
+        "fiocchi"
+      ],
+      "name": "Bokeh bianco come neve",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bokeh bianco come neve",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/bokeh-neve.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "white",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/raggi-dal-cielo.jpg",
+        "sha256": "5d8f885d91d58f2be827abcdb2ae3f32a10cd6d3a80bfe9e826baa29f7be4ed7",
+        "size": 436142
+      },
+      "height": 3000,
+      "id": "raggi-dal-cielo",
+      "keywords": [
+        "raggi",
+        "cielo",
+        "divino",
+        "sole"
+      ],
+      "name": "Raggi di luce dal cielo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Raggi di luce dal cielo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-dal-cielo.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/raggi-sole-angolo.jpg",
+        "sha256": "f964dbd1bc4d5ca0ca35b63125d2ad240cf465c4d0567a28e97fc62fe687d5cc",
+        "size": 551799
+      },
+      "height": 3000,
+      "id": "raggi-sole-angolo",
+      "keywords": [
+        "raggi",
+        "sole",
+        "angolo",
+        "mattino"
+      ],
+      "name": "Raggi di sole dall'angolo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Raggi di sole dall'angolo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-sole-angolo.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/raggi-esplosione.jpg",
+        "sha256": "650b8b17240670fc0a0a0f25958d00074ec936b09d5188366cf734a915372ae7",
+        "size": 705954
+      },
+      "height": 3000,
+      "id": "raggi-esplosione",
+      "keywords": [
+        "raggi",
+        "esplosione",
+        "centro",
+        "potenza"
+      ],
+      "name": "Esplosione di raggi",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Esplosione di raggi",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-esplosione.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/raggi-blu-mistici.jpg",
+        "sha256": "98c941a90b9e2febef226317cd545aa8d94e4c8857951316c35fbddb16229147",
+        "size": 492366
+      },
+      "height": 3000,
+      "id": "raggi-blu-mistici",
+      "keywords": [
+        "raggi",
+        "mistico",
+        "notte",
+        "magia"
+      ],
+      "name": "Raggi blu mistici",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Raggi blu mistici",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-blu-mistici.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "purple",
+        "pink"
+      ],
+      "file": {
+        "path": "originals/raggi-viola.jpg",
+        "sha256": "5f24099e05d3ce096d354a290d594143c0b61e4be512eaae53029ef5707b795e",
+        "size": 436732
+      },
+      "height": 3000,
+      "id": "raggi-viola",
+      "keywords": [
+        "raggi",
+        "viola",
+        "palco",
+        "concerto"
+      ],
+      "name": "Raggi viola",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Raggi viola",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-viola.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/raggi-oro-centro.jpg",
+        "sha256": "a2c9c4011bfac329e2a54beb385dc59c5782285223fc2f1a33694b570db441fc",
+        "size": 752559
+      },
+      "height": 3000,
+      "id": "raggi-oro-centro",
+      "keywords": [
+        "raggi",
+        "oro",
+        "trionfo",
+        "centro"
+      ],
+      "name": "Raggiera dorata",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Raggiera dorata",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-oro-centro.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "green"
+      ],
+      "file": {
+        "path": "originals/raggi-verdi.jpg",
+        "sha256": "83e8e53a944195aa713a59b5fdeaeaaa3e7598e1e15f831507f0c88209fbba2a",
+        "size": 543685
+      },
+      "height": 3000,
+      "id": "raggi-verdi",
+      "keywords": [
+        "raggi",
+        "verde",
+        "foresta",
+        "magia"
+      ],
+      "name": "Raggi verdi",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Raggi verdi",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-verdi.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/raggi-rossi-palco.jpg",
+        "sha256": "706fac4d18645ca7d068f1855c49b6a308eba59c110c286c370bf3033d043eca",
+        "size": 397596
+      },
+      "height": 3000,
+      "id": "raggi-rossi-palco",
+      "keywords": [
+        "raggi",
+        "palco",
+        "concerto",
+        "rosso"
+      ],
+      "name": "Raggi rossi da palco",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Raggi rossi da palco",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-rossi-palco.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "pink",
+        "cyan",
+        "multi"
+      ],
+      "file": {
+        "path": "originals/laser-neon.jpg",
+        "sha256": "0a2f2a836c094e96fadebafd2f540d161a8cf8e94a88e88e5f80d4c011d5c9d8",
+        "size": 801731
+      },
+      "height": 3000,
+      "id": "laser-neon",
+      "keywords": [
+        "laser",
+        "neon",
+        "discoteca",
+        "concerto"
+      ],
+      "name": "Laser neon",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Laser neon",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/laser-neon.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "light-rays",
+      "colors": [
+        "green"
+      ],
+      "file": {
+        "path": "originals/laser-verdi.jpg",
+        "sha256": "ba882e5c7ffcf8b1d0ec91e006b679ee86efc4ee802c4d87329edfac40e9dca4",
+        "size": 798933
+      },
+      "height": 3000,
+      "id": "laser-verdi",
+      "keywords": [
+        "laser",
+        "verde",
+        "rave",
+        "concerto"
+      ],
+      "name": "Laser verdi",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Laser verdi",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/laser-verdi.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/scintille-cielo-stellato.jpg",
+        "sha256": "8edb3a7538c241812aa9513ea8d793197a1d3f37f332a4f4b577e988e281b0ba",
+        "size": 343229
+      },
+      "height": 2400,
+      "id": "scintille-cielo-stellato",
+      "keywords": [
+        "stelle",
+        "notte",
+        "cielo",
+        "polvere"
+      ],
+      "name": "Cielo stellato",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Cielo stellato",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-cielo-stellato.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/scintille-glitter-oro.jpg",
+        "sha256": "d705dc01548fcf1eaacaa1cb24f9914ee2dd2be87e8e5fd599785c56cfea9b71",
+        "size": 525602
+      },
+      "height": 2400,
+      "id": "scintille-glitter-oro",
+      "keywords": [
+        "glitter",
+        "oro",
+        "festa",
+        "brillantini"
+      ],
+      "name": "Glitter dorato",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Glitter dorato",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-glitter-oro.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "blue",
+        "pink",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/scintille-polvere-fata.jpg",
+        "sha256": "e5a669af69d2eb67f0d8ecc7e3e8885c948fe9ae57fd74243de2f188bb5cac40",
+        "size": 387823
+      },
+      "height": 2400,
+      "id": "scintille-polvere-fata",
+      "keywords": [
+        "magia",
+        "fata",
+        "scia",
+        "brillantini"
+      ],
+      "name": "Polvere di fata",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Polvere di fata",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-polvere-fata.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "white",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/scintille-stelle-8.jpg",
+        "sha256": "0757cd39403bf332332546858a6b399f8944927f02f0d8875faec8813b4d1bda",
+        "size": 257893
+      },
+      "height": 2400,
+      "id": "scintille-stelle-8",
+      "keywords": [
+        "stelle",
+        "brillio",
+        "luci",
+        "festa"
+      ],
+      "name": "Stelle a otto punte",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Stelle a otto punte",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-stelle-8.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/scintilla-singola.jpg",
+        "sha256": "7230eaf6b966595e1a75f83ae088e77528e2790ddec9a8ddb464a28b4b9d026a",
+        "size": 193611
+      },
+      "height": 2400,
+      "id": "scintilla-singola",
+      "keywords": [
+        "stella",
+        "brillio",
+        "singola",
+        "luce"
+      ],
+      "name": "Scintilla singola",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Scintilla singola",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintilla-singola.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/scintilla-singola-oro.jpg",
+        "sha256": "cbdc8bdd678e567ab84256f695f3be64f0ba29b45a41a13ecb56679f803b4d73",
+        "size": 214274
+      },
+      "height": 2400,
+      "id": "scintilla-singola-oro",
+      "keywords": [
+        "stella",
+        "brillio",
+        "oro",
+        "luce"
+      ],
+      "name": "Scintilla dorata",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Scintilla dorata",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintilla-singola-oro.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "white",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/scintille-pioggia.jpg",
+        "sha256": "f929dfd2041fc6ec4b84556a42f37160d6b186e7b461fc070612fd8fc622e172",
+        "size": 464426
+      },
+      "height": 2400,
+      "id": "scintille-pioggia",
+      "keywords": [
+        "pioggia",
+        "scintille",
+        "caduta",
+        "festa"
+      ],
+      "name": "Pioggia di scintille",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Pioggia di scintille",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-pioggia.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/scintille-fuoco.jpg",
+        "sha256": "52571ded1015b9714780223a6c78c4bd9151ca3ecc95630b86729aa34f413f6e",
+        "size": 738494
+      },
+      "height": 2400,
+      "id": "scintille-fuoco",
+      "keywords": [
+        "fuoco",
+        "braci",
+        "scintille",
+        "falò"
+      ],
+      "name": "Scintille di fuoco",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Scintille di fuoco",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-fuoco.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "blue",
+        "cyan",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/scintille-magia-blu.jpg",
+        "sha256": "83976d3161cd97418fb68769fb16d0f01ee6d8b38b9fa54e960dbb2635d4a142",
+        "size": 548947
+      },
+      "height": 2400,
+      "id": "scintille-magia-blu",
+      "keywords": [
+        "magia",
+        "incantesimo",
+        "polvere",
+        "blu"
+      ],
+      "name": "Magia blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Magia blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-magia-blu.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "sparkles",
+      "colors": [
+        "pink"
+      ],
+      "file": {
+        "path": "originals/scintille-rosa.jpg",
+        "sha256": "771f3bc642de53cbde2a90761c352115559d8b727976ab4b002bdb5c26e98069",
+        "size": 442103
+      },
+      "height": 2400,
+      "id": "scintille-rosa",
+      "keywords": [
+        "glitter",
+        "rosa",
+        "brillantini",
+        "festa"
+      ],
+      "name": "Brillantini rosa",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Brillantini rosa",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-rosa.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/fumo-nebbia-bassa.jpg",
+        "sha256": "442dde2adca5ee1c4d62d8f38d19652927f139d93d438d5083fd1ce993857470",
+        "size": 385969
+      },
+      "height": 3000,
+      "id": "fumo-nebbia-bassa",
+      "keywords": [
+        "nebbia",
+        "fumo",
+        "terra",
+        "atmosfera"
+      ],
+      "name": "Nebbia bassa",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Nebbia bassa",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-nebbia-bassa.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/fumo-denso.jpg",
+        "sha256": "324138aa58561d11ed35d5ad233268e7416357bff7b1239a296733627b94d4da",
+        "size": 523134
+      },
+      "height": 3000,
+      "id": "fumo-denso",
+      "keywords": [
+        "fumo",
+        "denso",
+        "nebbia",
+        "atmosfera"
+      ],
+      "name": "Fumo denso",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fumo denso",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-denso.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/fumo-volute.jpg",
+        "sha256": "4f1d1625fe3589f65c784f747b2febc7237dc40fbb2267851ecb54bfa6687a4c",
+        "size": 425224
+      },
+      "height": 3000,
+      "id": "fumo-volute",
+      "keywords": [
+        "fumo",
+        "volute",
+        "sigaretta",
+        "incenso"
+      ],
+      "name": "Volute di fumo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Volute di fumo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-volute.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/fumo-foschia-blu.jpg",
+        "sha256": "fc2515f09a5f2c964d7881966a20ac1268cf558da523c97d877cfcdf212c2652",
+        "size": 473350
+      },
+      "height": 3000,
+      "id": "fumo-foschia-blu",
+      "keywords": [
+        "foschia",
+        "nebbia",
+        "notte",
+        "atmosfera"
+      ],
+      "name": "Foschia blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Foschia blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-foschia-blu.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "purple",
+        "pink"
+      ],
+      "file": {
+        "path": "originals/fumo-nuvola-viola.jpg",
+        "sha256": "7333a6658fff8cd56ca6ecffd887622f57d75a0e5285563acd3dcf3463a4851c",
+        "size": 358826
+      },
+      "height": 3000,
+      "id": "fumo-nuvola-viola",
+      "keywords": [
+        "nuvola",
+        "viola",
+        "magia",
+        "nebulosa"
+      ],
+      "name": "Nuvola viola",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Nuvola viola",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-nuvola-viola.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/fumo-rosso.jpg",
+        "sha256": "6b1795329d2c1f677e2af687a6e349fe07d71c30bf5d0a6ff211eef4d57fdd9d",
+        "size": 615318
+      },
+      "height": 3000,
+      "id": "fumo-rosso",
+      "keywords": [
+        "fumo",
+        "rosso",
+        "fumogeno",
+        "stadio"
+      ],
+      "name": "Fumo rosso",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fumo rosso",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-rosso.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "green"
+      ],
+      "file": {
+        "path": "originals/fumo-tossico.jpg",
+        "sha256": "50caa0efcfac37d94a28cb63b6361e2f4e431584e2a2534dffdfcec630614ab0",
+        "size": 489580
+      },
+      "height": 3000,
+      "id": "fumo-tossico",
+      "keywords": [
+        "fumo",
+        "tossico",
+        "verde",
+        "veleno"
+      ],
+      "name": "Fumo tossico verde",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fumo tossico verde",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-tossico.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "pink",
+        "cyan",
+        "multi"
+      ],
+      "file": {
+        "path": "originals/fumo-nebulosa.jpg",
+        "sha256": "a08c38876a5504d287cbf715f65d683227940e0889c214aab775814040dede0f",
+        "size": 586788
+      },
+      "height": 3000,
+      "id": "fumo-nebulosa",
+      "keywords": [
+        "nebulosa",
+        "spazio",
+        "galassia",
+        "cosmo"
+      ],
+      "name": "Nebulosa rosa e ciano",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Nebulosa rosa e ciano",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-nebulosa.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/fumo-caldo.jpg",
+        "sha256": "6d31f01c0f6b1c0dc50c2075919b66ba4a67e1e0e02c7b6d71a438ba1af0347f",
+        "size": 418532
+      },
+      "height": 3000,
+      "id": "fumo-caldo",
+      "keywords": [
+        "fumo",
+        "arancione",
+        "fumogeno",
+        "tramonto"
+      ],
+      "name": "Fumo arancione",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fumo arancione",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-caldo.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "smoke",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/fumo-nuvola-bianca.jpg",
+        "sha256": "7796462d52710b4ecf75e883af9e920667a6072463c1abc89d86db562e261ff6",
+        "size": 315500
+      },
+      "height": 3000,
+      "id": "fumo-nuvola-bianca",
+      "keywords": [
+        "nuvola",
+        "cielo",
+        "sogno",
+        "morbido"
+      ],
+      "name": "Nuvola bianca",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Nuvola bianca",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fumo-nuvola-bianca.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "orange",
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/fuoco-fiamma.jpg",
+        "sha256": "78e692c0334191936f6560a5a41fb1d78a46884f5514913aeb46cc0472823c71",
+        "size": 231907
+      },
+      "height": 2400,
+      "id": "fuoco-fiamma",
+      "keywords": [
+        "fuoco",
+        "fiamma",
+        "caldo",
+        "candela"
+      ],
+      "name": "Fiamma",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fiamma",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fuoco-fiamma.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/fuoco-fiamma-blu.jpg",
+        "sha256": "c4e92f6fb7d4db34274b4c1e0df8a1604630bffa190657bb297f0ecfb60efb26",
+        "size": 227560
+      },
+      "height": 2400,
+      "id": "fuoco-fiamma-blu",
+      "keywords": [
+        "fuoco",
+        "fiamma",
+        "gas",
+        "blu"
+      ],
+      "name": "Fiamma blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fiamma blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fuoco-fiamma-blu.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "orange",
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/fuoco-a-terra.jpg",
+        "sha256": "73e91f21965230736b5d77ed85fe7bb0ea596379128c21c3d114506d3c31198c",
+        "size": 431433
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "fuoco-a-terra",
+      "keywords": [
+        "fuoco",
+        "incendio",
+        "fiamme",
+        "inferno"
+      ],
+      "name": "Fuoco a terra",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fuoco a terra",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fuoco-a-terra.webp",
+      "width": 3000
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "blue",
+        "white",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/energia-fulmine.jpg",
+        "sha256": "087bd7d99ff96171f2dd4951df56ca6eecf07837cc3eea53138e519db24087d1",
+        "size": 324760
+      },
+      "height": 2400,
+      "id": "energia-fulmine",
+      "keywords": [
+        "fulmine",
+        "tempesta",
+        "elettricità",
+        "lampo"
+      ],
+      "name": "Fulmine",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fulmine",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/energia-fulmine.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "purple"
+      ],
+      "file": {
+        "path": "originals/energia-fulmine-viola.jpg",
+        "sha256": "0439c2f6abf0021e49d5bbbc9dc62fea7779a625cd1831768b1817237656c947",
+        "size": 334151
+      },
+      "height": 2400,
+      "id": "energia-fulmine-viola",
+      "keywords": [
+        "fulmine",
+        "tempesta",
+        "elettricità",
+        "viola"
+      ],
+      "name": "Fulmine viola",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fulmine viola",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/energia-fulmine-viola.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "purple",
+        "pink"
+      ],
+      "file": {
+        "path": "originals/energia-plasma.jpg",
+        "sha256": "33df9d0db4622a94c28607097d68190c78f85e7e2b7429bfcb7f365f110fef51",
+        "size": 391003
+      },
+      "height": 2400,
+      "id": "energia-plasma",
+      "keywords": [
+        "plasma",
+        "elettricità",
+        "sfera",
+        "energia"
+      ],
+      "name": "Sfera al plasma",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sfera al plasma",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/energia-plasma.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "cyan",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/energia-anello.jpg",
+        "sha256": "9af8c9e7f40ead3b6fe0944460ab4c7b83f9443f53f2cdca0f39881f3a6dc94c",
+        "size": 332448
+      },
+      "height": 2400,
+      "id": "energia-anello",
+      "keywords": [
+        "energia",
+        "anello",
+        "portale",
+        "elettricità"
+      ],
+      "name": "Anello di energia",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Anello di energia",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/energia-anello.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "orange",
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/fuoco-esplosione.jpg",
+        "sha256": "a7e02bba4ac67740ccef76c939b3bdb25be7dc84519778a306b00da478f8728c",
+        "size": 390845
+      },
+      "height": 2400,
+      "id": "fuoco-esplosione",
+      "keywords": [
+        "esplosione",
+        "fuoco",
+        "boom",
+        "azione"
+      ],
+      "name": "Esplosione",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Esplosione",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fuoco-esplosione.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/fuoco-cometa.jpg",
+        "sha256": "45cfa0cc39d3687589e303cfea07fa1145440a6836461d373d9c53e2e351a851",
+        "size": 229589
+      },
+      "height": 2400,
+      "id": "fuoco-cometa",
+      "keywords": [
+        "cometa",
+        "meteora",
+        "fuoco",
+        "scia"
+      ],
+      "name": "Cometa di fuoco",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Cometa di fuoco",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/fuoco-cometa.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "fire-energy",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/energia-cometa-blu.jpg",
+        "sha256": "c9918c306054e56e6c2235b08ed060f5a589d59e24563eaa3986a23f8e7c4b72",
+        "size": 222020
+      },
+      "height": 2400,
+      "id": "energia-cometa-blu",
+      "keywords": [
+        "cometa",
+        "stella cadente",
+        "scia",
+        "spazio"
+      ],
+      "name": "Cometa blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Cometa blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/energia-cometa-blu.webp",
+      "width": 2400
+    },
+    {
+      "background": "opaque",
+      "blend": "overlay",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-grana.jpg",
+        "sha256": "e101efa0a7e3a61e044fe63cf1643d4c47e2af022f023c9f9c5b1d46881e0925",
+        "size": 3331912
+      },
+      "height": 2400,
+      "id": "texture-grana",
+      "keywords": [
+        "grana",
+        "pellicola",
+        "rumore",
+        "analogico"
+      ],
+      "name": "Grana di pellicola",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Grana di pellicola",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-grana.webp",
+      "width": 2400
+    },
+    {
+      "background": "opaque",
+      "blend": "overlay",
+      "category": "textures",
+      "colors": [
+        "multi"
+      ],
+      "file": {
+        "path": "originals/texture-rumore-colore.jpg",
+        "sha256": "e391191cd563fd8448ece97ae4ceb1726572b9585fdd0db7de665b0706a555d5",
+        "size": 7302214
+      },
+      "height": 2400,
+      "id": "texture-rumore-colore",
+      "keywords": [
+        "rumore",
+        "digitale",
+        "grana",
+        "colori"
+      ],
+      "name": "Rumore a colori",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Rumore a colori",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-rumore-colore.webp",
+      "width": 2400
+    },
+    {
+      "background": "black",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-polvere-graffi.jpg",
+        "sha256": "6511c4466b063b76e8c6edc3769b5616614915d4fe6d4d5dfd33324cf35c11c0",
+        "size": 361902
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "texture-polvere-graffi",
+      "keywords": [
+        "polvere",
+        "graffi",
+        "vecchio",
+        "pellicola"
+      ],
+      "name": "Polvere e graffi",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Polvere e graffi",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-polvere-graffi.webp",
+      "width": 3000
+    },
+    {
+      "background": "opaque",
+      "blend": "multiply",
+      "category": "textures",
+      "colors": [
+        "white",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/texture-carta.jpg",
+        "sha256": "e9a06212a1e045040f37defd1c2ad53fe5ac014333eb1458b169da1e946c86af",
+        "size": 1403386
+      },
+      "height": 3000,
+      "id": "texture-carta",
+      "keywords": [
+        "carta",
+        "foglio",
+        "fibra",
+        "vintage"
+      ],
+      "name": "Carta",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Carta",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-carta.webp",
+      "width": 3000
+    },
+    {
+      "background": "opaque",
+      "blend": "multiply",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-carta-stropicciata.jpg",
+        "sha256": "4d343fc0ade3ce4c2b1d40214e9f2aa1fe5e17a2e3651718d249f16c705f66ce",
+        "size": 1584693
+      },
+      "height": 3000,
+      "id": "texture-carta-stropicciata",
+      "keywords": [
+        "carta",
+        "stropicciata",
+        "pieghe",
+        "grunge"
+      ],
+      "name": "Carta stropicciata",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Carta stropicciata",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-carta-stropicciata.webp",
+      "width": 3000
+    },
+    {
+      "background": "opaque",
+      "blend": "multiply",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-grunge.jpg",
+        "sha256": "151e36dc79154427aa07c804ceb45a003b64f6af16c74687d910cc5a2b6cf504",
+        "size": 2430907
+      },
+      "height": 3000,
+      "id": "texture-grunge",
+      "keywords": [
+        "grunge",
+        "sporco",
+        "macchie",
+        "rovinato"
+      ],
+      "name": "Grunge",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Grunge",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-grunge.webp",
+      "width": 3000
+    },
+    {
+      "background": "opaque",
+      "blend": "overlay",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-cemento.jpg",
+        "sha256": "df01401162812e48ae1da7c26c7d04a191b902b2e625a7ecab4309f92b4b4adf",
+        "size": 1842598
+      },
+      "height": 3000,
+      "id": "texture-cemento",
+      "keywords": [
+        "cemento",
+        "muro",
+        "urbano",
+        "pietra"
+      ],
+      "name": "Cemento",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Cemento",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-cemento.webp",
+      "width": 3000
+    },
+    {
+      "background": "opaque",
+      "blend": "multiply",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-retino.jpg",
+        "sha256": "4caa670d87f058a491dd99680539b32bae5dc78dfaa8f34d61f1802d30401328",
+        "size": 4076826
+      },
+      "height": 3000,
+      "id": "texture-retino",
+      "keywords": [
+        "retino",
+        "punti",
+        "fumetto",
+        "pop art"
+      ],
+      "name": "Retino a punti",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Retino a punti",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-retino.webp",
+      "width": 3000
+    },
+    {
+      "background": "opaque",
+      "blend": "overlay",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-linee-tv.jpg",
+        "sha256": "bbf0ae0afbc83086c5cd2d06a5eb39e89dd2900d75b09f0c8564684e975df888",
+        "size": 2559919
+      },
+      "height": 2400,
+      "id": "texture-linee-tv",
+      "keywords": [
+        "linee",
+        "tv",
+        "monitor",
+        "retro"
+      ],
+      "name": "Linee TV",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Linee TV",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-linee-tv.webp",
+      "width": 2400
+    },
+    {
+      "background": "opaque",
+      "blend": "multiply",
+      "category": "textures",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/texture-vignettatura.jpg",
+        "sha256": "f690788909eb6bbd995e66ec6b1d506ada9eb9c7497e31ce2c35038072249dd3",
+        "size": 391526
+      },
+      "height": 3000,
+      "id": "texture-vignettatura",
+      "keywords": [
+        "vignettatura",
+        "bordi scuri",
+        "cornice",
+        "foto"
+      ],
+      "name": "Vignettatura",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Vignettatura",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/texture-vignettatura.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/sticker-stella.png",
+        "sha256": "2fb2067acd94b345b626369c65ea933643df6ac05275df025ca9011cc5c6b74c",
+        "size": 147724
+      },
+      "height": 1600,
+      "id": "sticker-stella",
+      "keywords": [
+        "stella",
+        "sticker",
+        "adesivo",
+        "premio"
+      ],
+      "name": "Stella",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Stella",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-stella.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "red",
+        "pink"
+      ],
+      "file": {
+        "path": "originals/sticker-cuore.png",
+        "sha256": "77fcdb29e9d2bf09d11c0642439d87e577f440bf37c8cbe240085f277ceca0c1",
+        "size": 164363
+      },
+      "height": 1600,
+      "id": "sticker-cuore",
+      "keywords": [
+        "cuore",
+        "amore",
+        "sticker",
+        "adesivo"
+      ],
+      "name": "Cuore",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Cuore",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-cuore.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "cyan",
+        "white",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/sticker-scintilla.png",
+        "sha256": "7c0840915d6745de450ce243d35d39898a5d9234e13fd74092f7ba4573652058",
+        "size": 111537
+      },
+      "height": 1600,
+      "id": "sticker-scintilla",
+      "keywords": [
+        "scintilla",
+        "brillio",
+        "sticker",
+        "adesivo"
+      ],
+      "name": "Scintilla",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Scintilla",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-scintilla.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "yellow"
+      ],
+      "file": {
+        "path": "originals/sticker-fulmine.png",
+        "sha256": "4ba7e915c0741b26585caa8b54ee6cfe154972333e6e0959c0139aa2bf05a776",
+        "size": 126685
+      },
+      "height": 1600,
+      "id": "sticker-fulmine",
+      "keywords": [
+        "fulmine",
+        "energia",
+        "sticker",
+        "adesivo"
+      ],
+      "name": "Fulmine",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fulmine",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-fulmine.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/sticker-corona.png",
+        "sha256": "4a46e79987fcf5f50fe2f0687bd7ee337440768a9ff6f187a4bb3dd087bca9ce",
+        "size": 147028
+      },
+      "height": 1600,
+      "id": "sticker-corona",
+      "keywords": [
+        "corona",
+        "re",
+        "regina",
+        "sticker"
+      ],
+      "name": "Corona",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Corona",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-corona.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/sticker-bollino.png",
+        "sha256": "6ea10e871831209caaabac2dd4ebd2f38b227c5d742245340a78daf8cf550889",
+        "size": 180651
+      },
+      "height": 1600,
+      "id": "sticker-bollino",
+      "keywords": [
+        "bollino",
+        "offerta",
+        "nuovo",
+        "sticker"
+      ],
+      "name": "Bollino a raggiera",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bollino a raggiera",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-bollino.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "blue"
+      ],
+      "file": {
+        "path": "originals/sticker-freccia.png",
+        "sha256": "90bf62def485213e2dbb3e2104610200920a7789cc05bde0a4af5da1191aad7d",
+        "size": 90912
+      },
+      "height": 1600,
+      "id": "sticker-freccia",
+      "keywords": [
+        "freccia",
+        "direzione",
+        "indicatore",
+        "sticker"
+      ],
+      "name": "Freccia",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Freccia",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-freccia.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "orange",
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/sticker-fiamma.png",
+        "sha256": "89522c3d0b1431345a5ba21a09e07297ee36e086d7b9ca31e5fa641ad354fe92",
+        "size": 138440
+      },
+      "height": 1600,
+      "id": "sticker-fiamma",
+      "keywords": [
+        "fiamma",
+        "fuoco",
+        "hot",
+        "sticker"
+      ],
+      "name": "Fiamma",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fiamma",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-fiamma.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "yellow",
+        "white"
+      ],
+      "file": {
+        "path": "originals/sticker-luna.png",
+        "sha256": "706effadb9dad81bf55b6d3192dffa535216ca2c34574167c9df66deb882d6cf",
+        "size": 146484
+      },
+      "height": 1600,
+      "id": "sticker-luna",
+      "keywords": [
+        "luna",
+        "notte",
+        "sogno",
+        "sticker"
+      ],
+      "name": "Luna",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luna",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-luna.webp",
+      "width": 1600
+    },
+    {
+      "background": "transparent",
+      "category": "stickers",
+      "colors": [
+        "purple",
+        "pink"
+      ],
+      "file": {
+        "path": "originals/sticker-nota.png",
+        "sha256": "cb975bd271d7b2ae6a476ce5b2eac4b1ff83051df2f65bd240298ab5416be46f",
+        "size": 70897
+      },
+      "height": 1600,
+      "id": "sticker-nota",
+      "keywords": [
+        "musica",
+        "nota",
+        "canzone",
+        "sticker"
+      ],
+      "name": "Nota musicale",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Nota musicale",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/sticker-nota.webp",
+      "width": 1600
+    }
+  ],
+  "version": 1
 }

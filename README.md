@@ -14,9 +14,12 @@ Vedi [LICENSE](LICENSE).
 
 ## Struttura
 - `catalog.json` — elenco degli elementi letto dal programma.
-- `thumbs/` — miniature (lato lungo ~400 px).
-- Originali: file allegati alle **Releases** (`file.path` = `<tag>/<nome>`); il programma ne verifica
-  dimensione e SHA-256.
+- `thumbs/` — miniature WebP (lato lungo 400 px).
+- `originals/` — file originali (JPEG su nero o PNG trasparenti, fino a 3200 px); il programma ne
+  verifica dimensione e SHA-256 prima di usarli.
+
+Tutti gli elementi sono generati in modo procedurale (nessuna foto o immagine di altri) dal
+generatore `tools/library-gen` del programma, che scrive anche `catalog.json`.
 
 ## Formato di un elemento
 ```json
@@ -27,9 +30,9 @@ Vedi [LICENSE](LICENSE).
   "keywords": ["anamorfico", "lente"],
   "colors": ["blue", "white"],
   "background": "black",
-  "width": 4000, "height": 2000,
+  "width": 3200, "height": 1800,
   "thumb": "thumbs/flare-001.webp",
-  "file": { "path": "v1/flare-001.png", "size": 123456, "sha256": "…" },
+  "file": { "path": "originals/flare-001.jpg", "size": 123456, "sha256": "…" },
   "source": {
     "origin": "generated",
     "title": "Riflesso anamorfico blu",
@@ -43,6 +46,8 @@ Vedi [LICENSE](LICENSE).
 - `category`: `lens-flares`, `light-leaks`, `glow`, `bokeh`, `light-rays`, `sparkles`, `smoke`,
   `fire-energy`, `textures`, `stickers`.
 - `colors`: `red`, `orange`, `yellow`, `green`, `cyan`, `blue`, `purple`, `pink`, `white`, `warm`, `cold`, `multi`.
-- `background`: `transparent` (PNG con trasparenza) o `black` (effetto su nero, inserito con fusione "Scherma").
+- `background`: `transparent` (PNG con trasparenza) `black` (effetto su nero, inserito con fusione "Scherma") o `opaque` (texture).
+- `blend` facoltativo: fusione all'inserimento (`normal`, `screen`, `multiply`, `overlay`, `soft-light`,
+  `lighten`, `color-dodge`); le texture usano `multiply` o `overlay`.
 - `fit` facoltativo: `cover` (copre la copertina) o `contain` (al centro).
 - Terze parti: `"origin": "external"`, `"license": "CC0-1.0"`, pagina originale in `url` (obbligatoria).
