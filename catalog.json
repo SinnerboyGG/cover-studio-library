@@ -1,16 +1,17 @@
 {
   "items": [
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "blue",
         "cold"
       ],
       "file": {
-        "path": "originals/flare-anamorfico-blu.jpg",
-        "sha256": "98a56719ebd26ddbcd505c647ce478ae795ec4c4d07ac67e33d4e1912bd8017b",
-        "size": 227368
+        "path": "originals/flare-anamorfico-blu.webp",
+        "sha256": "ff26071ce399426853b0c6f1bf08d9d0647f6a214a731870a66a171b3d52738c",
+        "size": 240386
       },
       "height": 1800,
       "id": "flare-anamorfico-blu",
@@ -33,15 +34,16 @@
       "width": 3200
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "purple"
       ],
       "file": {
-        "path": "originals/flare-anamorfico-viola.jpg",
-        "sha256": "2706bcd0f02c729f0be263d57899a223d1853137d3aa479a2b9b3f5360eadfed",
-        "size": 221401
+        "path": "originals/flare-anamorfico-viola.webp",
+        "sha256": "3c96e515bca088f07d134dc0f6be84f352bd11f747a15c49a51a8c560c952e03",
+        "size": 250656
       },
       "height": 1800,
       "id": "flare-anamorfico-viola",
@@ -64,16 +66,17 @@
       "width": 3200
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "orange",
         "warm"
       ],
       "file": {
-        "path": "originals/flare-sole-caldo.jpg",
-        "sha256": "37a47ee9325c5b4bbdfd949051169a9f67d138993a62dfa299254a70dfe264a0",
-        "size": 302180
+        "path": "originals/flare-sole-caldo.webp",
+        "sha256": "8766ac4529c9541eda49139538e914d43dcbbba1b35f5cc5d7b05fd2efb6a40e",
+        "size": 619804
       },
       "height": 2400,
       "id": "flare-sole-caldo",
@@ -96,15 +99,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/flare-stella-bianca.jpg",
-        "sha256": "9770c810884910fa8eca63106932718f651ffbdf81b5ec64064945271f275c0e",
-        "size": 241958
+        "path": "originals/flare-stella-bianca.webp",
+        "sha256": "7b1ba32a687c00191e5ffd7575501044adef3cdd1bde34278194e85e2c2a1155",
+        "size": 510502
       },
       "height": 2400,
       "id": "flare-stella-bianca",
@@ -127,16 +131,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "cyan",
         "cold"
       ],
       "file": {
-        "path": "originals/flare-cinematico-ciano.jpg",
-        "sha256": "15755474307495cb4357d7c3012b577223e03f98f9d490f659f569537fec892d",
-        "size": 262670
+        "path": "originals/flare-cinematico-ciano.webp",
+        "sha256": "b04a4cf8936dc3409383fd8bed8accbaa69bf90e5aad2ef1320f598862aba198",
+        "size": 495522
       },
       "height": 1800,
       "id": "flare-cinematico-ciano",
@@ -159,16 +164,17 @@
       "width": 3200
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "multi",
         "white"
       ],
       "file": {
-        "path": "originals/flare-arcobaleno.jpg",
-        "sha256": "aadbc49f6e5923c4cb369583055bc93ea48d40bb56c9781b1d146ed6ac17e8cc",
-        "size": 319558
+        "path": "originals/flare-arcobaleno.webp",
+        "sha256": "8dfffd58ef37524451846d1999733281dbf63c9c8691214767fcc158f93079da",
+        "size": 637490
       },
       "height": 2400,
       "id": "flare-arcobaleno",
@@ -191,16 +197,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "red",
         "warm"
       ],
       "file": {
-        "path": "originals/flare-rosso-intenso.jpg",
-        "sha256": "6f28b0ca600c11938d2cb16594165ead068d0248068cf2e1667ac4d2d44a1d4d",
-        "size": 265516
+        "path": "originals/flare-rosso-intenso.webp",
+        "sha256": "919baa716434fa3357174ec665a41f94933c773d1dc2f3b989fa992ae0eaf0c3",
+        "size": 478208
       },
       "height": 1800,
       "id": "flare-rosso-intenso",
@@ -223,16 +230,17 @@
       "width": 3200
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/flare-dorato-angolo.jpg",
-        "sha256": "12660d55670cdb0605d186e49db42f0fe2981bcfef6ab21c1db396aedc2dcfda",
-        "size": 270168
+        "path": "originals/flare-dorato-angolo.webp",
+        "sha256": "b36303d48b201ca97b26943eba741325a8eba8689107bc7ab2cb1ad1d7dcdac3",
+        "size": 478002
       },
       "height": 2400,
       "id": "flare-dorato-angolo",
@@ -255,15 +263,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "green"
       ],
       "file": {
-        "path": "originals/flare-verde-smeraldo.jpg",
-        "sha256": "869e40f58514d4ebece927690ac62f6bb5c95bc4e220c0be1f54831561c6a0e4",
-        "size": 274969
+        "path": "originals/flare-verde-smeraldo.webp",
+        "sha256": "3e623f9a2d7ddacc840687d76552ace5b7aaa1e6555f36835e86d5ee237768c6",
+        "size": 516924
       },
       "height": 2400,
       "id": "flare-verde-smeraldo",
@@ -286,15 +295,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "lens-flares",
       "colors": [
         "pink"
       ],
       "file": {
-        "path": "originals/flare-rosa-sogno.jpg",
-        "sha256": "e9a6f27effe07822f16ce9b9add8cb32676e88894e37b2379cf3c4229f33760b",
-        "size": 319828
+        "path": "originals/flare-rosa-sogno.webp",
+        "sha256": "4526b88bcdec537ea7ea07e5adbe23b07884a373ef9e0d8a1fc4305fdf1baaf3",
+        "size": 609770
       },
       "height": 2400,
       "id": "flare-rosa-sogno",
@@ -317,7 +327,8 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "orange",
@@ -325,9 +336,9 @@
         "warm"
       ],
       "file": {
-        "path": "originals/leak-tramonto.jpg",
-        "sha256": "7651e39ba3c097e7667b2a9fb48fd1220030631660cb4cc52a225cefe2450930",
-        "size": 346855
+        "path": "originals/leak-tramonto.webp",
+        "sha256": "81f757563595c083199b1160c9be94cdcecf108573d2d984f215dba293cb9543",
+        "size": 346402
       },
       "height": 3000,
       "id": "leak-tramonto",
@@ -350,16 +361,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "red",
         "warm"
       ],
       "file": {
-        "path": "originals/leak-rosso-pellicola.jpg",
-        "sha256": "93c67aa8cf92dc917d49adc8bd61a847e5036f033bf0abfa013276836ef42301",
-        "size": 337554
+        "path": "originals/leak-rosso-pellicola.webp",
+        "sha256": "f5d1519452bfca717a1bc56639cb40a5e014b1fe4d98a171eca5fca67f9071ba",
+        "size": 327000
       },
       "height": 3000,
       "id": "leak-rosso-pellicola",
@@ -382,16 +394,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/leak-oro.jpg",
-        "sha256": "1782bf8a10f9a1cb0e1b4154454e0294861bc699a2d3a05cb037cfed63424ccf",
-        "size": 353529
+        "path": "originals/leak-oro.webp",
+        "sha256": "4f3083e3737655cd0327d8f3641a089f9c4daad00524dbd91f63e363ca8f4cd7",
+        "size": 373400
       },
       "height": 3000,
       "id": "leak-oro",
@@ -414,15 +427,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "multi"
       ],
       "file": {
-        "path": "originals/leak-prisma.jpg",
-        "sha256": "84148ad1901f944e1afb422c5db3c82ed7f21f8595ca9f5aeec94fd1e3be1065",
-        "size": 406696
+        "path": "originals/leak-prisma.webp",
+        "sha256": "e2f5b2e51a01dfc5708f10b44613eab2dcf6dff65fe3482af5fdf4922c332b7a",
+        "size": 388238
       },
       "height": 3000,
       "id": "leak-prisma",
@@ -445,7 +459,8 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "pink",
@@ -453,9 +468,9 @@
         "cold"
       ],
       "file": {
-        "path": "originals/leak-magenta-blu.jpg",
-        "sha256": "f8b73753635ec28282a56f1d412f8ab37effbfc36f79574022d7630e04ee5557",
-        "size": 350645
+        "path": "originals/leak-magenta-blu.webp",
+        "sha256": "a84f3bbb086602e9d53d4636910e1de38a9017b830d3f1a1998e08a93e7b56f5",
+        "size": 391404
       },
       "height": 3000,
       "id": "leak-magenta-blu",
@@ -478,16 +493,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "cyan",
         "cold"
       ],
       "file": {
-        "path": "originals/leak-ciano-freddo.jpg",
-        "sha256": "341b5dbc41e422529f56bab1618d90cf1d9c1a10e8cc51382fac1b93d2036b1c",
-        "size": 343367
+        "path": "originals/leak-ciano-freddo.webp",
+        "sha256": "b2ba31f7694803709a70561b4740e031dcccb971ce3e6dd1470204682bb0bf72",
+        "size": 444780
       },
       "height": 3000,
       "id": "leak-ciano-freddo",
@@ -510,15 +526,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "purple"
       ],
       "file": {
-        "path": "originals/leak-viola-notte.jpg",
-        "sha256": "32bee93ff2d0e038b7b9a01186aab3616438209d9e2ad9204f58d68c1de6acbe",
-        "size": 336587
+        "path": "originals/leak-viola-notte.webp",
+        "sha256": "dac0eaf88f9a4d382a94f07e5ddc8399c3064d71d2264a1b5e2e843f77d756d7",
+        "size": 351548
       },
       "height": 3000,
       "id": "leak-viola-notte",
@@ -541,7 +558,8 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "orange",
@@ -549,9 +567,9 @@
         "warm"
       ],
       "file": {
-        "path": "originals/leak-pesca.jpg",
-        "sha256": "dfed4b12f3d12aca17a23257fe966718cfaabd8cd08b85f871e05c23e033fd06",
-        "size": 348049
+        "path": "originals/leak-pesca.webp",
+        "sha256": "57e75ba08269b46215fb8a5c8e9a1815c9c57b1f6803d048c01a3b75fa8a40bd",
+        "size": 263632
       },
       "height": 3000,
       "id": "leak-pesca",
@@ -574,16 +592,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "green",
         "yellow"
       ],
       "file": {
-        "path": "originals/leak-verde-acido.jpg",
-        "sha256": "93784c0c979a55b904227b302c575e9900176c9613d84a339e8afe892acb4347",
-        "size": 353429
+        "path": "originals/leak-verde-acido.webp",
+        "sha256": "b4033ad2f55c49c5e98aab737a06aa71ccc72b58aee042c9641e581fd90b3ede",
+        "size": 350264
       },
       "height": 3000,
       "id": "leak-verde-acido",
@@ -606,16 +625,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-leaks",
       "colors": [
         "multi",
         "warm"
       ],
       "file": {
-        "path": "originals/leak-prisma-caldo.jpg",
-        "sha256": "c34284e01277af3edde0a3aa4ba5de04af7ecda90649c10611c58a7629e6b9ba",
-        "size": 471507
+        "path": "originals/leak-prisma-caldo.webp",
+        "sha256": "6666c51746702ad4fa2e8a2888ef918b7d2cf69fb91284d7d7a3f2f6a8269b18",
+        "size": 520752
       },
       "height": 3000,
       "id": "leak-prisma-caldo",
@@ -638,15 +658,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/glow-sfera-bianca.jpg",
-        "sha256": "f4f878fe476ae83c39b2d03d4302281246aca53b76e0652bc0c599563d6b0148",
-        "size": 221093
+        "path": "originals/glow-sfera-bianca.webp",
+        "sha256": "7970f1c1558b4cf7b5e784efbabfbfc8d64d519e0fb2d50a6b577b7908305584",
+        "size": 349828
       },
       "height": 2400,
       "id": "glow-sfera-bianca",
@@ -669,16 +690,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "blue",
         "cold"
       ],
       "file": {
-        "path": "originals/glow-sfera-blu.jpg",
-        "sha256": "3101923a1980bba80f48e0b18f19ec24c674f64ec9e287b40fc347b581b01aae",
-        "size": 217288
+        "path": "originals/glow-sfera-blu.webp",
+        "sha256": "7c31d9f1872bb3e92f84d80876780153fb36b00520e9b49e73e8fddf2100e806",
+        "size": 283384
       },
       "height": 2400,
       "id": "glow-sfera-blu",
@@ -702,16 +724,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/glow-sfera-oro.jpg",
-        "sha256": "1b903dfec1d1d7c0103d6ba1df484c4ca2c3da046ed0eb430c2f399bb5252fff",
-        "size": 227251
+        "path": "originals/glow-sfera-oro.webp",
+        "sha256": "7fd97b24dbcaade2af97efe6185f8910878b155decbfe5bea3edc09030d1f602",
+        "size": 324056
       },
       "height": 2400,
       "id": "glow-sfera-oro",
@@ -734,15 +757,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "pink"
       ],
       "file": {
-        "path": "originals/glow-sfera-rosa.jpg",
-        "sha256": "ae584af67910a1b3266b72d8fec7d4f8ad036a6077a3159895d84cc8489c8a6c",
-        "size": 221073
+        "path": "originals/glow-sfera-rosa.webp",
+        "sha256": "c1baf7282743518355f1b47a98694c3242566bcc2d6faa078a64b63f6284dbfb",
+        "size": 322368
       },
       "height": 2400,
       "id": "glow-sfera-rosa",
@@ -765,15 +789,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "green"
       ],
       "file": {
-        "path": "originals/glow-sfera-verde.jpg",
-        "sha256": "4f48cbad978b825c39dd2de3c9affa52128051e713c72b9a11dac3c283c6a8f8",
-        "size": 220628
+        "path": "originals/glow-sfera-verde.webp",
+        "sha256": "fe87dbc995704e266aabdb050a31d0a557f2b927590ab0dab7500ccb4673fa2f",
+        "size": 317828
       },
       "height": 2400,
       "id": "glow-sfera-verde",
@@ -796,16 +821,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "pink",
         "purple"
       ],
       "file": {
-        "path": "originals/glow-anello-neon.jpg",
-        "sha256": "6a3d9c0a504e96521c292cdbdb90421adb82884f505de274006c8ba3b0de27fd",
-        "size": 296236
+        "path": "originals/glow-anello-neon.webp",
+        "sha256": "d82e1f93d60bb78062a6a6210c2a13661d7628e5d4db5e5e2a6c74eee27d8aa9",
+        "size": 404398
       },
       "height": 2400,
       "id": "glow-anello-neon",
@@ -828,16 +854,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "cyan",
         "cold"
       ],
       "file": {
-        "path": "originals/glow-anello-ciano.jpg",
-        "sha256": "29c145874a5b91b0d34e73d4be8412bc21777bb821b18197bef052f209cd0cee",
-        "size": 307883
+        "path": "originals/glow-anello-ciano.webp",
+        "sha256": "31e32de2a8dacc13210d0db06ffd630e082f92be897d9f492a1de360c83bfc4c",
+        "size": 436474
       },
       "height": 2400,
       "id": "glow-anello-ciano",
@@ -860,16 +887,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "orange",
         "warm"
       ],
       "file": {
-        "path": "originals/glow-aura-fuoco.jpg",
-        "sha256": "272698cbc85b55c9cdac47f0a13fad304c265508f6ea39df2657ceca0d903e38",
-        "size": 321470
+        "path": "originals/glow-aura-fuoco.webp",
+        "sha256": "1eb98cfc1f558560a23c3d86d314129f55b9407a9ebfd499a3853b75efc5a52c",
+        "size": 582266
       },
       "height": 2400,
       "id": "glow-aura-fuoco",
@@ -892,16 +920,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "blue",
         "pink"
       ],
       "file": {
-        "path": "originals/glow-doppio-blu-rosa.jpg",
-        "sha256": "79301d72c5b6ab940d82680653ab910a53a2bd2d7c1d37244f405cf13590f85e",
-        "size": 224120
+        "path": "originals/glow-doppio-blu-rosa.webp",
+        "sha256": "e842052dbb1b6839c90f18ee10eacea14ba141c01b7a8ea85fff142a253dbef0",
+        "size": 295624
       },
       "height": 2400,
       "id": "glow-doppio-blu-rosa",
@@ -924,7 +953,8 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "glow",
       "colors": [
         "orange",
@@ -932,9 +962,9 @@
         "warm"
       ],
       "file": {
-        "path": "originals/glow-doppio-caldo.jpg",
-        "sha256": "87da6d991adc66a4f174e094150ba6e90b09f2258768fd875b75daa0c8149731",
-        "size": 226724
+        "path": "originals/glow-doppio-caldo.webp",
+        "sha256": "56fcbf8e8c966d792d3420216a54ee660a3fe6442de8c46f3748ca294315d02e",
+        "size": 291360
       },
       "height": 2400,
       "id": "glow-doppio-caldo",
@@ -957,16 +987,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/bokeh-oro.jpg",
-        "sha256": "f109a0eff8ffd3a2dffae7561ff94e0e7d5504c4011fce5100a0a90a4da0065a",
-        "size": 494478
+        "path": "originals/bokeh-oro.webp",
+        "sha256": "27479434cb37f8f2062edcb965a87bfc48d407baca4fde10fe9e2234cd8adc71",
+        "size": 927632
       },
       "height": 3000,
       "id": "bokeh-oro",
@@ -989,16 +1020,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "blue",
         "cold"
       ],
       "file": {
-        "path": "originals/bokeh-blu-citta.jpg",
-        "sha256": "a924e20ba35a9bd375761c3356743ab98daed2aa81e8084190aac2d84948624b",
-        "size": 505288
+        "path": "originals/bokeh-blu-citta.webp",
+        "sha256": "0acf97172a6ac8163b4c6010b59fc7fd2dd7d614e2e4d044b8e7b7eb3462aa8c",
+        "size": 947644
       },
       "height": 3000,
       "id": "bokeh-blu-citta",
@@ -1021,15 +1053,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "multi"
       ],
       "file": {
-        "path": "originals/bokeh-multicolore.jpg",
-        "sha256": "0bf681f7d345c877857151284d2122ec25d94babe37bf74f6002049401fcd644",
-        "size": 505333
+        "path": "originals/bokeh-multicolore.webp",
+        "sha256": "58185c5e4be68c3df7eb0b2a16a79887fdbc42b177312409aca3d3dd6a75bb14",
+        "size": 936982
       },
       "height": 3000,
       "id": "bokeh-multicolore",
@@ -1052,15 +1085,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "pink"
       ],
       "file": {
-        "path": "originals/bokeh-rosa.jpg",
-        "sha256": "ea4db4457af1b66ee2e0e25e2da501688bd930e41e1ecdb3669ca03677f8c0f7",
-        "size": 468467
+        "path": "originals/bokeh-rosa.webp",
+        "sha256": "d995b48a921b972831056c4764cead1d9d25766cb16cfe3c6293c3c0a0007f4b",
+        "size": 833270
       },
       "height": 3000,
       "id": "bokeh-rosa",
@@ -1083,16 +1117,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "orange",
         "warm"
       ],
       "file": {
-        "path": "originals/bokeh-esagoni-caldi.jpg",
-        "sha256": "51737e6c978208ca008a2fb5e056b5e9bce8806b9b4fc5f495ddf95a3f7ed708",
-        "size": 491615
+        "path": "originals/bokeh-esagoni-caldi.webp",
+        "sha256": "b32079cba3eab3d166c31fc6933a29db9b46b73618a52c267c68669bafa19374",
+        "size": 780092
       },
       "height": 3000,
       "id": "bokeh-esagoni-caldi",
@@ -1115,7 +1150,8 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "cyan",
@@ -1123,9 +1159,9 @@
         "cold"
       ],
       "file": {
-        "path": "originals/bokeh-esagoni-freddi.jpg",
-        "sha256": "ac88a051715d112f9a5d8d6dd8fdc6b593dc01a5708e275d885e6f97cc521470",
-        "size": 476521
+        "path": "originals/bokeh-esagoni-freddi.webp",
+        "sha256": "e378cf3beadada7d66b8c56a657976a4c4b7dd838c44e29f5fa7d352140a28a8",
+        "size": 726316
       },
       "height": 3000,
       "id": "bokeh-esagoni-freddi",
@@ -1148,16 +1184,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "pink",
         "red"
       ],
       "file": {
-        "path": "originals/bokeh-cuori-rosa.jpg",
-        "sha256": "d5c17104643068b953ca3f323c3daa220924ea601aff89d397bebc900b050420",
-        "size": 391520
+        "path": "originals/bokeh-cuori-rosa.webp",
+        "sha256": "50f57fd801b0da1869530a10bec5c330ad55e640f3fe5d121e6046224f970dfd",
+        "size": 570352
       },
       "height": 3000,
       "id": "bokeh-cuori-rosa",
@@ -1180,16 +1217,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/bokeh-cuori-oro.jpg",
-        "sha256": "e95c36c0535260e06adafa4d01b7d6cae31986870ff59fe3f02b09ebea7328c2",
-        "size": 417889
+        "path": "originals/bokeh-cuori-oro.webp",
+        "sha256": "195e875b073af88f225f373d1112fafe4f577d094569cdbb5a772cd9411ee7e6",
+        "size": 622484
       },
       "height": 3000,
       "id": "bokeh-cuori-oro",
@@ -1212,15 +1250,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "green"
       ],
       "file": {
-        "path": "originals/bokeh-verde.jpg",
-        "sha256": "90c2b832a35f39a09f94881189e63423b17b70dc9d60673f63edae9b04f08d09",
-        "size": 502803
+        "path": "originals/bokeh-verde.webp",
+        "sha256": "da0832f284a6408d495ffd1503093f3cca696bb7cfe78c6b8e749dd306ec51fa",
+        "size": 936798
       },
       "height": 3000,
       "id": "bokeh-verde",
@@ -1243,16 +1282,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "bokeh",
       "colors": [
         "white",
         "cold"
       ],
       "file": {
-        "path": "originals/bokeh-neve.jpg",
-        "sha256": "720f5dbad8472bc311bcbeb04f74bec2e705ffdd06703a7970e48a02892d955d",
-        "size": 415227
+        "path": "originals/bokeh-neve.webp",
+        "sha256": "01aaece3717403f2cc5159cc337a204aea69dcbd698e21de8c40df6dd9974ee0",
+        "size": 663766
       },
       "height": 3000,
       "id": "bokeh-neve",
@@ -1275,16 +1315,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "white",
         "warm"
       ],
       "file": {
-        "path": "originals/raggi-dal-cielo.jpg",
-        "sha256": "5d8f885d91d58f2be827abcdb2ae3f32a10cd6d3a80bfe9e826baa29f7be4ed7",
-        "size": 436142
+        "path": "originals/raggi-dal-cielo.webp",
+        "sha256": "9bdc57538143f3fca97fcac2430ea3cac1e63483456a9f6c226836803a3fca19",
+        "size": 1109814
       },
       "height": 3000,
       "id": "raggi-dal-cielo",
@@ -1307,16 +1348,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/raggi-sole-angolo.jpg",
-        "sha256": "f964dbd1bc4d5ca0ca35b63125d2ad240cf465c4d0567a28e97fc62fe687d5cc",
-        "size": 551799
+        "path": "originals/raggi-sole-angolo.webp",
+        "sha256": "70c124c95a1872741641413e377c42ad2ca83eaf46c0e2c35cfcdaa209175334",
+        "size": 1210358
       },
       "height": 3000,
       "id": "raggi-sole-angolo",
@@ -1339,15 +1381,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/raggi-esplosione.jpg",
-        "sha256": "650b8b17240670fc0a0a0f25958d00074ec936b09d5188366cf734a915372ae7",
-        "size": 705954
+        "path": "originals/raggi-esplosione.webp",
+        "sha256": "285d6a62ea7b9608e83edbaf44d7f785a6b73fd1c4a116f4753a27850e2b9edc",
+        "size": 2151782
       },
       "height": 3000,
       "id": "raggi-esplosione",
@@ -1370,16 +1413,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "blue",
         "cold"
       ],
       "file": {
-        "path": "originals/raggi-blu-mistici.jpg",
-        "sha256": "98c941a90b9e2febef226317cd545aa8d94e4c8857951316c35fbddb16229147",
-        "size": 492366
+        "path": "originals/raggi-blu-mistici.webp",
+        "sha256": "abfbbf56baaaeaa9a6288988f6de54df34fb662aab8d01e77e951fdd6cddc86e",
+        "size": 861612
       },
       "height": 3000,
       "id": "raggi-blu-mistici",
@@ -1402,16 +1446,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "purple",
         "pink"
       ],
       "file": {
-        "path": "originals/raggi-viola.jpg",
-        "sha256": "5f24099e05d3ce096d354a290d594143c0b61e4be512eaae53029ef5707b795e",
-        "size": 436732
+        "path": "originals/raggi-viola.webp",
+        "sha256": "46105c2e088012be0ee8489503d7c78c01cd3870740290f502a1458cd1b204c0",
+        "size": 842514
       },
       "height": 3000,
       "id": "raggi-viola",
@@ -1434,16 +1479,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/raggi-oro-centro.jpg",
-        "sha256": "a2c9c4011bfac329e2a54beb385dc59c5782285223fc2f1a33694b570db441fc",
-        "size": 752559
+        "path": "originals/raggi-oro-centro.webp",
+        "sha256": "f9603b7319bafbe29fc99f2d60d86d19ed499420f50294640c56e8ee803461a4",
+        "size": 1265550
       },
       "height": 3000,
       "id": "raggi-oro-centro",
@@ -1466,15 +1512,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "green"
       ],
       "file": {
-        "path": "originals/raggi-verdi.jpg",
-        "sha256": "83e8e53a944195aa713a59b5fdeaeaaa3e7598e1e15f831507f0c88209fbba2a",
-        "size": 543685
+        "path": "originals/raggi-verdi.webp",
+        "sha256": "dcda79f7002be9518b4d16f478153d917b5fc5fb31d04147e99735db935556fc",
+        "size": 927502
       },
       "height": 3000,
       "id": "raggi-verdi",
@@ -1497,16 +1544,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "red",
         "warm"
       ],
       "file": {
-        "path": "originals/raggi-rossi-palco.jpg",
-        "sha256": "706fac4d18645ca7d068f1855c49b6a308eba59c110c286c370bf3033d043eca",
-        "size": 397596
+        "path": "originals/raggi-rossi-palco.webp",
+        "sha256": "e0cfe4da939f22927b1512c7bcbdcff2757db66cb6810c0c0dbe44d273aec741",
+        "size": 628400
       },
       "height": 3000,
       "id": "raggi-rossi-palco",
@@ -1529,7 +1577,8 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "pink",
@@ -1537,9 +1586,9 @@
         "multi"
       ],
       "file": {
-        "path": "originals/laser-neon.jpg",
-        "sha256": "0a2f2a836c094e96fadebafd2f540d161a8cf8e94a88e88e5f80d4c011d5c9d8",
-        "size": 801731
+        "path": "originals/laser-neon.webp",
+        "sha256": "e0455da785b616465b0004b7a2e112ee6603113cc0057eb707969e9e9176bc2f",
+        "size": 1401324
       },
       "height": 3000,
       "id": "laser-neon",
@@ -1562,15 +1611,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "light-rays",
       "colors": [
         "green"
       ],
       "file": {
-        "path": "originals/laser-verdi.jpg",
-        "sha256": "ba882e5c7ffcf8b1d0ec91e006b679ee86efc4ee802c4d87329edfac40e9dca4",
-        "size": 798933
+        "path": "originals/laser-verdi.webp",
+        "sha256": "96991981b28845153604803a49a752ede41b9bad3ee9a15efee2b65ca7a222c1",
+        "size": 1266688
       },
       "height": 3000,
       "id": "laser-verdi",
@@ -1593,15 +1643,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/scintille-cielo-stellato.jpg",
-        "sha256": "8edb3a7538c241812aa9513ea8d793197a1d3f37f332a4f4b577e988e281b0ba",
-        "size": 343229
+        "path": "originals/scintille-cielo-stellato.webp",
+        "sha256": "3f8f8fbc8d979474cd3bb769d4c448e730bc6b4808fc15c6ac3dc693f39ece4d",
+        "size": 580104
       },
       "height": 2400,
       "id": "scintille-cielo-stellato",
@@ -1624,16 +1675,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/scintille-glitter-oro.jpg",
-        "sha256": "d705dc01548fcf1eaacaa1cb24f9914ee2dd2be87e8e5fd599785c56cfea9b71",
-        "size": 525602
+        "path": "originals/scintille-glitter-oro.webp",
+        "sha256": "f1497e85adf3ed68734df66653ade9ec5426d45fa970356d1f9d944e6d7a5cce",
+        "size": 1057782
       },
       "height": 2400,
       "id": "scintille-glitter-oro",
@@ -1656,7 +1708,8 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "blue",
@@ -1664,9 +1717,9 @@
         "cold"
       ],
       "file": {
-        "path": "originals/scintille-polvere-fata.jpg",
-        "sha256": "e5a669af69d2eb67f0d8ecc7e3e8885c948fe9ae57fd74243de2f188bb5cac40",
-        "size": 387823
+        "path": "originals/scintille-polvere-fata.webp",
+        "sha256": "ac48a38af8adcfaf87b878ec195f03405d5a93a163263eae744dab79345161db",
+        "size": 660604
       },
       "height": 2400,
       "id": "scintille-polvere-fata",
@@ -1689,16 +1742,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "white",
         "cold"
       ],
       "file": {
-        "path": "originals/scintille-stelle-8.jpg",
-        "sha256": "0757cd39403bf332332546858a6b399f8944927f02f0d8875faec8813b4d1bda",
-        "size": 257893
+        "path": "originals/scintille-stelle-8.webp",
+        "sha256": "018c7c47de4527f8b73ba52e4022da6b940a7f66a701f128b65f17a23578e537",
+        "size": 406816
       },
       "height": 2400,
       "id": "scintille-stelle-8",
@@ -1721,15 +1775,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/scintilla-singola.jpg",
-        "sha256": "7230eaf6b966595e1a75f83ae088e77528e2790ddec9a8ddb464a28b4b9d026a",
-        "size": 193611
+        "path": "originals/scintilla-singola.webp",
+        "sha256": "c6e9f228ffe0f67519e4ee107e90f54821a923ccbeb580fe7b3a62c155b61989",
+        "size": 186416
       },
       "height": 2400,
       "id": "scintilla-singola",
@@ -1752,16 +1807,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "yellow",
         "warm"
       ],
       "file": {
-        "path": "originals/scintilla-singola-oro.jpg",
-        "sha256": "cbdc8bdd678e567ab84256f695f3be64f0ba29b45a41a13ecb56679f803b4d73",
-        "size": 214274
+        "path": "originals/scintilla-singola-oro.webp",
+        "sha256": "e31f05fb8dc14412e9435d864e07af7f9772c35677e56a580b7e299fc9087e27",
+        "size": 311736
       },
       "height": 2400,
       "id": "scintilla-singola-oro",
@@ -1784,16 +1840,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "white",
         "cold"
       ],
       "file": {
-        "path": "originals/scintille-pioggia.jpg",
-        "sha256": "f929dfd2041fc6ec4b84556a42f37160d6b186e7b461fc070612fd8fc622e172",
-        "size": 464426
+        "path": "originals/scintille-pioggia.webp",
+        "sha256": "e489f9f7d4120d4fc24acb81a03183cf1264e6c3877fed7b2018e165f559e63b",
+        "size": 1047148
       },
       "height": 2400,
       "id": "scintille-pioggia",
@@ -1816,16 +1873,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "orange",
         "warm"
       ],
       "file": {
-        "path": "originals/scintille-fuoco.jpg",
-        "sha256": "52571ded1015b9714780223a6c78c4bd9151ca3ecc95630b86729aa34f413f6e",
-        "size": 738494
+        "path": "originals/scintille-fuoco.webp",
+        "sha256": "ff6009fed660efa7664612f681043578c090f9bdbece8e851413d0277afcbf72",
+        "size": 1699920
       },
       "height": 2400,
       "id": "scintille-fuoco",
@@ -1848,7 +1906,8 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "blue",
@@ -1856,9 +1915,9 @@
         "cold"
       ],
       "file": {
-        "path": "originals/scintille-magia-blu.jpg",
-        "sha256": "83976d3161cd97418fb68769fb16d0f01ee6d8b38b9fa54e960dbb2635d4a142",
-        "size": 548947
+        "path": "originals/scintille-magia-blu.webp",
+        "sha256": "7532bff22d9a963a16dc73ce748e25432e6496d493a8c9ad4fc5a2a5f769c150",
+        "size": 1116474
       },
       "height": 2400,
       "id": "scintille-magia-blu",
@@ -1881,15 +1940,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "sparkles",
       "colors": [
         "pink"
       ],
       "file": {
-        "path": "originals/scintille-rosa.jpg",
-        "sha256": "771f3bc642de53cbde2a90761c352115559d8b727976ab4b002bdb5c26e98069",
-        "size": 442103
+        "path": "originals/scintille-rosa.webp",
+        "sha256": "a1919f2ae2a3305eadb93b7b59a46b70ccbe82ad29180b170876f27aff5db3e3",
+        "size": 888320
       },
       "height": 2400,
       "id": "scintille-rosa",
@@ -1912,15 +1972,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/fumo-nebbia-bassa.jpg",
-        "sha256": "442dde2adca5ee1c4d62d8f38d19652927f139d93d438d5083fd1ce993857470",
-        "size": 385969
+        "path": "originals/fumo-nebbia-bassa.webp",
+        "sha256": "f911c018125d2608786c604432e2b4262bee3fb6381f92a6874c48ddc23b5485",
+        "size": 636108
       },
       "height": 3000,
       "id": "fumo-nebbia-bassa",
@@ -1943,15 +2004,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/fumo-denso.jpg",
-        "sha256": "324138aa58561d11ed35d5ad233268e7416357bff7b1239a296733627b94d4da",
-        "size": 523134
+        "path": "originals/fumo-denso.webp",
+        "sha256": "badacc9c50d458832c22d80bf0731a34e0d9a785bdfde2ef4dbf69dfcf008e8c",
+        "size": 1234012
       },
       "height": 3000,
       "id": "fumo-denso",
@@ -1974,15 +2036,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/fumo-volute.jpg",
-        "sha256": "4f1d1625fe3589f65c784f747b2febc7237dc40fbb2267851ecb54bfa6687a4c",
-        "size": 425224
+        "path": "originals/fumo-volute.webp",
+        "sha256": "c6f0d1f41b21679a9e7ea6e3a18b9cb5a3724c1f41a9ac702c78b0a1c75ba962",
+        "size": 1017436
       },
       "height": 3000,
       "id": "fumo-volute",
@@ -2005,16 +2068,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "blue",
         "cold"
       ],
       "file": {
-        "path": "originals/fumo-foschia-blu.jpg",
-        "sha256": "fc2515f09a5f2c964d7881966a20ac1268cf558da523c97d877cfcdf212c2652",
-        "size": 473350
+        "path": "originals/fumo-foschia-blu.webp",
+        "sha256": "cbcb764e2254be5993c23398513bc4098a84f42484d5124c39f343413dd9baaa",
+        "size": 848228
       },
       "height": 3000,
       "id": "fumo-foschia-blu",
@@ -2037,16 +2101,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "purple",
         "pink"
       ],
       "file": {
-        "path": "originals/fumo-nuvola-viola.jpg",
-        "sha256": "7333a6658fff8cd56ca6ecffd887622f57d75a0e5285563acd3dcf3463a4851c",
-        "size": 358826
+        "path": "originals/fumo-nuvola-viola.webp",
+        "sha256": "df64656da4755cc6eb32d6e743f18f6f45f853c5ca0752be230268e9569647bb",
+        "size": 536902
       },
       "height": 3000,
       "id": "fumo-nuvola-viola",
@@ -2069,16 +2134,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "red",
         "warm"
       ],
       "file": {
-        "path": "originals/fumo-rosso.jpg",
-        "sha256": "6b1795329d2c1f677e2af687a6e349fe07d71c30bf5d0a6ff211eef4d57fdd9d",
-        "size": 615318
+        "path": "originals/fumo-rosso.webp",
+        "sha256": "ccd034f8dceaf028c2374c9fa0f1b6890fb8a67f257f459de2fe15a7f12dcdb3",
+        "size": 858560
       },
       "height": 3000,
       "id": "fumo-rosso",
@@ -2101,15 +2167,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "green"
       ],
       "file": {
-        "path": "originals/fumo-tossico.jpg",
-        "sha256": "50caa0efcfac37d94a28cb63b6361e2f4e431584e2a2534dffdfcec630614ab0",
-        "size": 489580
+        "path": "originals/fumo-tossico.webp",
+        "sha256": "519c7ae8fad2f3c423159f135a94cc3a5779dbf1cbafd2135f5e071a2e2e24a2",
+        "size": 947628
       },
       "height": 3000,
       "id": "fumo-tossico",
@@ -2132,7 +2199,8 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "pink",
@@ -2140,9 +2208,9 @@
         "multi"
       ],
       "file": {
-        "path": "originals/fumo-nebulosa.jpg",
-        "sha256": "a08c38876a5504d287cbf715f65d683227940e0889c214aab775814040dede0f",
-        "size": 586788
+        "path": "originals/fumo-nebulosa.webp",
+        "sha256": "ee6a8d30106bc636fbbae65650a429c47f2ecf7cf0b786bacc5f4d3288a0730c",
+        "size": 1095224
       },
       "height": 3000,
       "id": "fumo-nebulosa",
@@ -2165,16 +2233,17 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "orange",
         "warm"
       ],
       "file": {
-        "path": "originals/fumo-caldo.jpg",
-        "sha256": "6d31f01c0f6b1c0dc50c2075919b66ba4a67e1e0e02c7b6d71a438ba1af0347f",
-        "size": 418532
+        "path": "originals/fumo-caldo.webp",
+        "sha256": "c0b73609af1b31c97bc71e081aa7311f745ebc55aab8c9f90c4599281cd4db82",
+        "size": 640770
       },
       "height": 3000,
       "id": "fumo-caldo",
@@ -2197,15 +2266,16 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "normal",
       "category": "smoke",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/fumo-nuvola-bianca.jpg",
-        "sha256": "7796462d52710b4ecf75e883af9e920667a6072463c1abc89d86db562e261ff6",
-        "size": 315500
+        "path": "originals/fumo-nuvola-bianca.webp",
+        "sha256": "3182451672d018d6834f64f7972ee7f780f532eeda4131b5fd38b484f37b6375",
+        "size": 630804
       },
       "height": 3000,
       "id": "fumo-nuvola-bianca",
@@ -2228,7 +2298,8 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "orange",
@@ -2236,9 +2307,9 @@
         "warm"
       ],
       "file": {
-        "path": "originals/fuoco-fiamma.jpg",
-        "sha256": "78e692c0334191936f6560a5a41fb1d78a46884f5514913aeb46cc0472823c71",
-        "size": 231907
+        "path": "originals/fuoco-fiamma.webp",
+        "sha256": "8729c68ae40e108843d50d186d55011f832f17d6814dc97e6037205fb9edff2c",
+        "size": 264984
       },
       "height": 2400,
       "id": "fuoco-fiamma",
@@ -2261,16 +2332,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "blue",
         "cold"
       ],
       "file": {
-        "path": "originals/fuoco-fiamma-blu.jpg",
-        "sha256": "c4e92f6fb7d4db34274b4c1e0df8a1604630bffa190657bb297f0ecfb60efb26",
-        "size": 227560
+        "path": "originals/fuoco-fiamma-blu.webp",
+        "sha256": "0b7baa29849765c230dcde4b89994275eab89b022eacc1aef7d89f3e560b75ee",
+        "size": 252632
       },
       "height": 2400,
       "id": "fuoco-fiamma-blu",
@@ -2293,7 +2365,8 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "orange",
@@ -2301,9 +2374,9 @@
         "warm"
       ],
       "file": {
-        "path": "originals/fuoco-a-terra.jpg",
-        "sha256": "73e91f21965230736b5d77ed85fe7bb0ea596379128c21c3d114506d3c31198c",
-        "size": 431433
+        "path": "originals/fuoco-a-terra.webp",
+        "sha256": "5789f3d9fdf5ce25f7049c428493d0720dd4ccc704d176de855070c684d470be",
+        "size": 358798
       },
       "fit": "cover",
       "height": 3000,
@@ -2327,7 +2400,8 @@
       "width": 3000
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "blue",
@@ -2335,9 +2409,9 @@
         "cold"
       ],
       "file": {
-        "path": "originals/energia-fulmine.jpg",
-        "sha256": "087bd7d99ff96171f2dd4951df56ca6eecf07837cc3eea53138e519db24087d1",
-        "size": 324760
+        "path": "originals/energia-fulmine.webp",
+        "sha256": "88ec8246c1d6c719adff7a7595c585cffefa3fca67268ec0fd90c9a9b730cd5e",
+        "size": 438990
       },
       "height": 2400,
       "id": "energia-fulmine",
@@ -2360,15 +2434,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "purple"
       ],
       "file": {
-        "path": "originals/energia-fulmine-viola.jpg",
-        "sha256": "0439c2f6abf0021e49d5bbbc9dc62fea7779a625cd1831768b1817237656c947",
-        "size": 334151
+        "path": "originals/energia-fulmine-viola.webp",
+        "sha256": "f6d1481584278d1f350de7acaedf9ef93dc5c1b66225934ec5bd85c3502c06a2",
+        "size": 442404
       },
       "height": 2400,
       "id": "energia-fulmine-viola",
@@ -2391,16 +2466,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "purple",
         "pink"
       ],
       "file": {
-        "path": "originals/energia-plasma.jpg",
-        "sha256": "33df9d0db4622a94c28607097d68190c78f85e7e2b7429bfcb7f365f110fef51",
-        "size": 391003
+        "path": "originals/energia-plasma.webp",
+        "sha256": "6594e10253270d3943d76350f513435c33ec94e868c2a27108f196abda55f692",
+        "size": 673544
       },
       "height": 2400,
       "id": "energia-plasma",
@@ -2423,16 +2499,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "cyan",
         "cold"
       ],
       "file": {
-        "path": "originals/energia-anello.jpg",
-        "sha256": "9af8c9e7f40ead3b6fe0944460ab4c7b83f9443f53f2cdca0f39881f3a6dc94c",
-        "size": 332448
+        "path": "originals/energia-anello.webp",
+        "sha256": "ea3f2b44b74b9ea20723d39b2817cea5ad101cfba865b0d10b20c8a5ab1d6ca5",
+        "size": 629642
       },
       "height": 2400,
       "id": "energia-anello",
@@ -2455,7 +2532,8 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "orange",
@@ -2463,9 +2541,9 @@
         "warm"
       ],
       "file": {
-        "path": "originals/fuoco-esplosione.jpg",
-        "sha256": "a7e02bba4ac67740ccef76c939b3bdb25be7dc84519778a306b00da478f8728c",
-        "size": 390845
+        "path": "originals/fuoco-esplosione.webp",
+        "sha256": "7b269e15e37b55a8b2d836b7980fff72f9a0093b3f8efdb73d9909c734022445",
+        "size": 651274
       },
       "height": 2400,
       "id": "fuoco-esplosione",
@@ -2488,16 +2566,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "orange",
         "warm"
       ],
       "file": {
-        "path": "originals/fuoco-cometa.jpg",
-        "sha256": "45cfa0cc39d3687589e303cfea07fa1145440a6836461d373d9c53e2e351a851",
-        "size": 229589
+        "path": "originals/fuoco-cometa.webp",
+        "sha256": "5495d591da48d4d8210800eed3c1d4e27069da6a2cc529aa4ba4a762feb87744",
+        "size": 181792
       },
       "height": 2400,
       "id": "fuoco-cometa",
@@ -2520,16 +2599,17 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "fire-energy",
       "colors": [
         "blue",
         "cold"
       ],
       "file": {
-        "path": "originals/energia-cometa-blu.jpg",
-        "sha256": "c9918c306054e56e6c2235b08ed060f5a589d59e24563eaa3986a23f8e7c4b72",
-        "size": 222020
+        "path": "originals/energia-cometa-blu.webp",
+        "sha256": "6ac14d0154732ce8f90d21590c16435f3064cf37a75b1478fa265f99d267c676",
+        "size": 176330
       },
       "height": 2400,
       "id": "energia-cometa-blu",
@@ -2616,15 +2696,16 @@
       "width": 2400
     },
     {
-      "background": "black",
+      "background": "transparent",
+      "blend": "screen",
       "category": "textures",
       "colors": [
         "white"
       ],
       "file": {
-        "path": "originals/texture-polvere-graffi.jpg",
-        "sha256": "6511c4466b063b76e8c6edc3769b5616614915d4fe6d4d5dfd33324cf35c11c0",
-        "size": 361902
+        "path": "originals/texture-polvere-graffi.webp",
+        "sha256": "c3185d948e6e2fdfbdf74736c66df3bb1b4df167a2fdc7a13ed74703a442f390",
+        "size": 213294
       },
       "fit": "cover",
       "height": 3000,
@@ -2874,6 +2955,1138 @@
     },
     {
       "background": "transparent",
+      "blend": "screen",
+      "category": "lens-flares",
+      "colors": [
+        "white",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/flare-fari-auto.webp",
+        "sha256": "0d37d2f76fa7e426728cf289d859f3f6f2f871dc7149f49102d063a18e383bee",
+        "size": 234064
+      },
+      "height": 1800,
+      "id": "flare-fari-auto",
+      "keywords": [
+        "fari",
+        "auto",
+        "notte",
+        "anamorfico",
+        "realistico"
+      ],
+      "name": "Fari d'auto nella notte",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fari d'auto nella notte",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-fari-auto.webp",
+      "width": 3200
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "lens-flares",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/flare-realistico-caldo.webp",
+        "sha256": "9945a599c4b0d76f15b941846221fc1454f8a64edc83d682d2d359f31caf6513",
+        "size": 645984
+      },
+      "height": 2400,
+      "id": "flare-realistico-caldo",
+      "keywords": [
+        "realistico",
+        "sole",
+        "lente",
+        "fotografia"
+      ],
+      "name": "Riflesso di lente realistico caldo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso di lente realistico caldo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-realistico-caldo.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "lens-flares",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/flare-realistico-freddo.webp",
+        "sha256": "9dad351ce3557725fcb83c8d3bfdb6afd6e18fda9076f9b272c060ebb7ccf6c7",
+        "size": 673682
+      },
+      "height": 2400,
+      "id": "flare-realistico-freddo",
+      "keywords": [
+        "realistico",
+        "lente",
+        "fotografia",
+        "studio"
+      ],
+      "name": "Riflesso di lente realistico freddo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso di lente realistico freddo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-realistico-freddo.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "lens-flares",
+      "colors": [
+        "orange",
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/flare-lampione.webp",
+        "sha256": "a48e167bf5b37c63e4ec2aa4b485197af7141da6c31014c626d5af8379a228ff",
+        "size": 672574
+      },
+      "height": 2400,
+      "id": "flare-lampione",
+      "keywords": [
+        "lampione",
+        "strada",
+        "notte",
+        "sodio"
+      ],
+      "name": "Luce di lampione",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce di lampione",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/flare-lampione.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-lampadina-calda.webp",
+        "sha256": "f3df6c0801d133aa038570748d623b43ea30986c817a44245770778bbe25641b",
+        "size": 319324
+      },
+      "height": 2400,
+      "id": "glow-lampadina-calda",
+      "keywords": [
+        "lampadina",
+        "luce",
+        "tungsteno",
+        "realistico"
+      ],
+      "name": "Lampadina calda",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Lampadina calda",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-lampadina-calda.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/glow-luce-fredda.webp",
+        "sha256": "49ab6518194d49f62100e57b438bbaa85494a72cc44fb6cfeb6eb01e9a7e44ee",
+        "size": 331608
+      },
+      "height": 2400,
+      "id": "glow-luce-fredda",
+      "keywords": [
+        "led",
+        "luce",
+        "fredda",
+        "realistico"
+      ],
+      "name": "Luce fredda",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce fredda",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-luce-fredda.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-candela.webp",
+        "sha256": "57ba457fb94ad446ff15d245d8eb113f1f930adb8230e50d487fca5d00a4e274",
+        "size": 271660
+      },
+      "height": 2400,
+      "id": "glow-candela",
+      "keywords": [
+        "candela",
+        "fiamma",
+        "calda",
+        "intimo"
+      ],
+      "name": "Luce di candela",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce di candela",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-candela.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-sole.webp",
+        "sha256": "6027308b92986be1ba93535420c337afc5e08d3094fbe068986f2c3a7eb28016",
+        "size": 808544
+      },
+      "height": 2400,
+      "id": "glow-sole",
+      "keywords": [
+        "sole",
+        "estate",
+        "cielo",
+        "realistico"
+      ],
+      "name": "Sole",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sole",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-sole.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "orange",
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-sole-tramonto.webp",
+        "sha256": "c7411e6b5675e8ae0a094fe9bb6916eaba2a1d6b992db0bae020aa39636f41a0",
+        "size": 724144
+      },
+      "height": 2400,
+      "id": "glow-sole-tramonto",
+      "keywords": [
+        "sole",
+        "tramonto",
+        "sera",
+        "realistico"
+      ],
+      "name": "Sole al tramonto",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Sole al tramonto",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-sole-tramonto.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "orange",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/glow-bordi-caldo.webp",
+        "sha256": "1aa849b67d27aba314000b5d74627f98627a435538fa823a28722d28be5b29a0",
+        "size": 253256
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "glow-bordi-caldo",
+      "keywords": [
+        "bordi",
+        "cornice",
+        "bagliore",
+        "sogno"
+      ],
+      "name": "Bagliore caldo dai bordi",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bagliore caldo dai bordi",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-bordi-caldo.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/glow-bordi-blu.webp",
+        "sha256": "125b765f34853e9f17ee592aa84a2e8ddd138e53adc6a39726935cf50b1cbf06",
+        "size": 215148
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "glow-bordi-blu",
+      "keywords": [
+        "bordi",
+        "cornice",
+        "bagliore",
+        "notte"
+      ],
+      "name": "Bagliore blu dai bordi",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Bagliore blu dai bordi",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/glow-bordi-blu.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "pink"
+      ],
+      "file": {
+        "path": "originals/neon-triangolo.webp",
+        "sha256": "7e6dced35462eda850efd3df9a684e773ed13df930f700620df012cfc9cc5346",
+        "size": 233822
+      },
+      "height": 2400,
+      "id": "neon-triangolo",
+      "keywords": [
+        "neon",
+        "triangolo",
+        "insegna",
+        "forma"
+      ],
+      "name": "Triangolo al neon",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Triangolo al neon",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/neon-triangolo.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "cyan",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/neon-quadrato.webp",
+        "sha256": "eb321933cf7b05e5a4720fa3c1e57c30d98fe23aac7947a1552e1e4afaf2846b",
+        "size": 131148
+      },
+      "height": 2400,
+      "id": "neon-quadrato",
+      "keywords": [
+        "neon",
+        "quadrato",
+        "cornice",
+        "insegna"
+      ],
+      "name": "Quadrato al neon",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Quadrato al neon",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/neon-quadrato.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "purple"
+      ],
+      "file": {
+        "path": "originals/neon-linea.webp",
+        "sha256": "9f62e8acb2e2c7a42ae25e088da88ce0d4b4569228a9c8bda7361dacf33c631b",
+        "size": 93620
+      },
+      "height": 2400,
+      "id": "neon-linea",
+      "keywords": [
+        "neon",
+        "linea",
+        "separatore",
+        "insegna"
+      ],
+      "name": "Linea al neon",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Linea al neon",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/neon-linea.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "glow",
+      "colors": [
+        "red",
+        "pink"
+      ],
+      "file": {
+        "path": "originals/neon-cuore.webp",
+        "sha256": "c6ee4379f54beae8f56f7b884a8ac5dcc37e698afeea9438763979d857d01c18",
+        "size": 364950
+      },
+      "height": 2400,
+      "id": "neon-cuore",
+      "keywords": [
+        "neon",
+        "cuore",
+        "amore",
+        "insegna"
+      ],
+      "name": "Cuore al neon",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Cuore al neon",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/neon-cuore.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "light-rays",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/raggi-faro-palco.webp",
+        "sha256": "c7f5ae9b70b6ea9c0311a0cc590b08d9b23b195ae5a74c18d5182afa901be5a2",
+        "size": 375884
+      },
+      "height": 3000,
+      "id": "raggi-faro-palco",
+      "keywords": [
+        "faro",
+        "palco",
+        "concerto",
+        "riflettore",
+        "realistico"
+      ],
+      "name": "Faro da palco",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Faro da palco",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-faro-palco.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "light-rays",
+      "colors": [
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/raggi-faro-blu.webp",
+        "sha256": "1a7b51a16503df430d145462a8e176df14f0dd2e3054877e92054e60ba55bcd3",
+        "size": 328998
+      },
+      "height": 3000,
+      "id": "raggi-faro-blu",
+      "keywords": [
+        "faro",
+        "palco",
+        "riflettore",
+        "notte"
+      ],
+      "name": "Faro blu",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Faro blu",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-faro-blu.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "light-rays",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/raggi-finestra.webp",
+        "sha256": "67c21e369145c499b268d276c6ce131df2ba9f1a1389bfb7253c689bdba0c68e",
+        "size": 445854
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "raggi-finestra",
+      "keywords": [
+        "finestra",
+        "luce",
+        "interno",
+        "mattino",
+        "realistico"
+      ],
+      "name": "Luce dalla finestra",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luce dalla finestra",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/raggi-finestra.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "light-rays",
+      "colors": [
+        "green",
+        "purple",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/aurora-boreale.webp",
+        "sha256": "e11c2b3d21352eb2aeb87e82b5c9a32cbd723a6a0a88502ece0b942224de49c4",
+        "size": 430632
+      },
+      "fit": "cover",
+      "height": 1800,
+      "id": "aurora-boreale",
+      "keywords": [
+        "aurora",
+        "cielo",
+        "notte",
+        "nord"
+      ],
+      "name": "Aurora boreale",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Aurora boreale",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/aurora-boreale.webp",
+      "width": 3200
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "light-rays",
+      "colors": [
+        "pink",
+        "cyan",
+        "multi"
+      ],
+      "file": {
+        "path": "originals/scie-luce-neon.webp",
+        "sha256": "9a25d392313680ac405a980c96fe15b2e23c37a0440b5edcd680e0697f3670ae",
+        "size": 1072288
+      },
+      "height": 3000,
+      "id": "scie-luce-neon",
+      "keywords": [
+        "scie",
+        "lunga esposizione",
+        "light painting",
+        "neon"
+      ],
+      "name": "Scie di luce neon",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Scie di luce neon",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scie-luce-neon.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "light-rays",
+      "colors": [
+        "orange",
+        "red",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/scie-luce-calde.webp",
+        "sha256": "ed91b212177b3bb2729a7b1d7ceafcc05aedc33068eddf0776a3813a620d1a0e",
+        "size": 1131632
+      },
+      "height": 3000,
+      "id": "scie-luce-calde",
+      "keywords": [
+        "scie",
+        "lunga esposizione",
+        "traffico",
+        "città"
+      ],
+      "name": "Scie di luce calde",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Scie di luce calde",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scie-luce-calde.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "cyan",
+        "blue",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/riflessi-caustiche.webp",
+        "sha256": "e5956a1d9916c56948c372ae58671c082353c7dcc3c5ae3f8c410b84b9f231d3",
+        "size": 2918158
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "riflessi-caustiche",
+      "keywords": [
+        "acqua",
+        "piscina",
+        "caustiche",
+        "mare",
+        "riflessi"
+      ],
+      "name": "Caustiche dell'acqua",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Caustiche dell'acqua",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflessi-caustiche.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/riflessi-caustiche-chiare.webp",
+        "sha256": "c2a67b0022c9b9d1c464a1690a6e5946242cbb9550881acd4371d9208f638baa",
+        "size": 2290356
+      },
+      "height": 3000,
+      "id": "riflessi-caustiche-chiare",
+      "keywords": [
+        "acqua",
+        "caustiche",
+        "luce",
+        "riflessi"
+      ],
+      "name": "Riflessi d'acqua chiari",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflessi d'acqua chiari",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflessi-caustiche-chiare.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/riflessi-speculari.webp",
+        "sha256": "e65eddf7e93c7b0d5aac7a57864f75c7be9bb14f726a2b51c593baef3a4a1ca2",
+        "size": 243956
+      },
+      "height": 2400,
+      "id": "riflessi-speculari",
+      "keywords": [
+        "riflessi",
+        "brillio",
+        "metallo",
+        "gioielli"
+      ],
+      "name": "Riflessi speculari",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflessi speculari",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflessi-speculari.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/riflessi-speculari-oro.webp",
+        "sha256": "c1f58d2e564e885d753965e418cfaa6f9cd7283d944f8a20568dc24a3849971c",
+        "size": 293422
+      },
+      "height": 2400,
+      "id": "riflessi-speculari-oro",
+      "keywords": [
+        "riflessi",
+        "oro",
+        "gioielli",
+        "lusso"
+      ],
+      "name": "Riflessi dorati",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflessi dorati",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflessi-speculari-oro.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/riflesso-singolo.webp",
+        "sha256": "32bc8d5221fe72bdeec3fb2686614cfc6976f7fb550bc3673d110bb951e5bf43",
+        "size": 102298
+      },
+      "height": 2400,
+      "id": "riflesso-singolo",
+      "keywords": [
+        "riflesso",
+        "brillio",
+        "stella",
+        "punto luce"
+      ],
+      "name": "Riflesso di luce singolo",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso di luce singolo",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflesso-singolo.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "white",
+        "cold"
+      ],
+      "file": {
+        "path": "originals/riflesso-singolo-ruotato.webp",
+        "sha256": "c740b558ad5f92871933d7e3e13800d4f1e7759d0dbcedcae5ce2804fe4a4964",
+        "size": 170926
+      },
+      "height": 2400,
+      "id": "riflesso-singolo-ruotato",
+      "keywords": [
+        "riflesso",
+        "brillio",
+        "stella",
+        "diffrazione"
+      ],
+      "name": "Riflesso di luce inclinato",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso di luce inclinato",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflesso-singolo-ruotato.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/riflessi-acqua-sole.webp",
+        "sha256": "9e32f970ee42cdda3887719e63da2d45b74e6b5f89837577dca91e07e6b52240",
+        "size": 933006
+      },
+      "fit": "cover",
+      "height": 1800,
+      "id": "riflessi-acqua-sole",
+      "keywords": [
+        "mare",
+        "acqua",
+        "sole",
+        "luccichio",
+        "tramonto"
+      ],
+      "name": "Luccichio del sole sull'acqua",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Luccichio del sole sull'acqua",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflessi-acqua-sole.webp",
+      "width": 3200
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/riflesso-vetro.webp",
+        "sha256": "96b7d2aa17ac758b505c06279d6944a495d854b7603471f0efd937848a6d1103",
+        "size": 353084
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "riflesso-vetro",
+      "keywords": [
+        "vetro",
+        "finestra",
+        "schermo",
+        "lucido"
+      ],
+      "name": "Riflesso su vetro",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso su vetro",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflesso-vetro.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "white"
+      ],
+      "file": {
+        "path": "originals/riflesso-vetro-verticale.webp",
+        "sha256": "750aececed9a5ea52d264e89ace21e3804ab7d2cf7956f75c673671b645d58ba",
+        "size": 312410
+      },
+      "fit": "cover",
+      "height": 3000,
+      "id": "riflesso-vetro-verticale",
+      "keywords": [
+        "vetro",
+        "vetrina",
+        "lucido",
+        "schermo"
+      ],
+      "name": "Riflesso su vetro verticale",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Riflesso su vetro verticale",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflesso-vetro-verticale.webp",
+      "width": 3000
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "multi"
+      ],
+      "file": {
+        "path": "originals/riflesso-prisma.webp",
+        "sha256": "51fd1261b24ebd3613cb286fc8aa1824b88a4a5c7aa478295eb0a5f2cba4c356",
+        "size": 100984
+      },
+      "height": 1800,
+      "id": "riflesso-prisma",
+      "keywords": [
+        "prisma",
+        "spettro",
+        "arcobaleno",
+        "rifrazione"
+      ],
+      "name": "Dispersione del prisma",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Dispersione del prisma",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflesso-prisma.webp",
+      "width": 3200
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "reflections",
+      "colors": [
+        "multi"
+      ],
+      "file": {
+        "path": "originals/riflesso-arcobaleno.webp",
+        "sha256": "2f367b530e1482aefe4c7150d4eb76ae84c15f355f88bb571a58bd183e9c0346",
+        "size": 140524
+      },
+      "fit": "cover",
+      "height": 1800,
+      "id": "riflesso-arcobaleno",
+      "keywords": [
+        "arcobaleno",
+        "cielo",
+        "pioggia",
+        "colori"
+      ],
+      "name": "Arcobaleno",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Arcobaleno",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/riflesso-arcobaleno.webp",
+      "width": 3200
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "sparkles",
+      "colors": [
+        "multi"
+      ],
+      "file": {
+        "path": "originals/scintille-fuochi-artificio.webp",
+        "sha256": "e319658d16196d48438473c9b6507aa81b67768363b1542e4d9e2d81d464b56f",
+        "size": 855614
+      },
+      "height": 2400,
+      "id": "scintille-fuochi-artificio",
+      "keywords": [
+        "fuochi d'artificio",
+        "festa",
+        "capodanno",
+        "esplosione"
+      ],
+      "name": "Fuochi d'artificio",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fuochi d'artificio",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-fuochi-artificio.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "screen",
+      "category": "sparkles",
+      "colors": [
+        "yellow",
+        "warm"
+      ],
+      "file": {
+        "path": "originals/scintille-fuochi-oro.webp",
+        "sha256": "3fcd2f3ee19b44484337fc0d5473fc918aaaab5ccf05036274ae38810b592ae7",
+        "size": 1131850
+      },
+      "height": 2400,
+      "id": "scintille-fuochi-oro",
+      "keywords": [
+        "fuochi d'artificio",
+        "oro",
+        "festa",
+        "capodanno"
+      ],
+      "name": "Fuochi d'artificio dorati",
+      "source": {
+        "author": "SinnerboyGG",
+        "license": "CC-BY-4.0",
+        "origin": "generated",
+        "title": "Fuochi d'artificio dorati",
+        "url": null,
+        "verified": "2026-12-04"
+      },
+      "thumb": "thumbs/scintille-fuochi-oro.webp",
+      "width": 2400
+    },
+    {
+      "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "yellow",
@@ -2906,6 +4119,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "red",
@@ -2938,6 +4152,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "cyan",
@@ -2971,6 +4186,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "yellow"
@@ -3002,6 +4218,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "yellow",
@@ -3034,6 +4251,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "red",
@@ -3066,6 +4284,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "blue"
@@ -3097,6 +4316,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "orange",
@@ -3130,6 +4350,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "yellow",
@@ -3162,6 +4383,7 @@
     },
     {
       "background": "transparent",
+      "blend": "normal",
       "category": "stickers",
       "colors": [
         "purple",
