@@ -46,7 +46,7 @@ generatore `tools/library-gen` del programma, che scrive anche `catalog.json`.
 - `category`: `lens-flares`, `light-leaks`, `glow`, `bokeh`, `light-rays`, `sparkles`, `smoke`,
   `fire-energy`, `textures`, `stickers`.
 - `colors`: `red`, `orange`, `yellow`, `green`, `cyan`, `blue`, `purple`, `pink`, `white`, `warm`, `cold`, `multi`.
-- `background`: `transparent` (PNG con trasparenza) `black` (effetto su nero, inserito con fusione "Scherma") o `opaque` (texture).
+- `background`: `transparent` (PNG con trasparenza) `black` (effetto su nero, inserito con fusione "Scolora") o `opaque` (texture).
 - `blend` facoltativo: fusione all'inserimento (`normal`, `screen`, `multiply`, `overlay`, `soft-light`,
   `lighten`, `color-dodge`); le texture usano `multiply` o `overlay`.
 - `fit` facoltativo: `cover` (copre la copertina) o `contain` (al centro).
